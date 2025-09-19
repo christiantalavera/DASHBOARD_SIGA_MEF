@@ -1,0 +1,6189 @@
+cultureInfo en-US
+
+	linguisticMetadata =
+			{
+			  "Version": "4.1.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "ordenes_siga": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ORDENES_SIGA"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ordenes siga": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ordene siga": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        },
+			        {
+			          "ORDENES_SIGA": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "ordenes_siga.ano_eje": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ORDENES_SIGA",
+			          "ConceptualProperty": "ANO_EJE"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ano eje": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ANO_EJE": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "AÑO": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "ordenes_siga.sec_ejec": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ORDENES_SIGA",
+			          "ConceptualProperty": "SEC_EJEC"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "sec ejec": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "SEC_EJEC": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "ordenes_siga.cod_centro_costo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ORDENES_SIGA",
+			          "ConceptualProperty": "COD_CENTRO_COSTO"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "cod centro costo": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "COD_CENTRO_COSTO": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "ordenes_siga.nombre_centro_costo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ORDENES_SIGA",
+			          "ConceptualProperty": "NOMBRE_CENTRO_COSTO"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nombre centro costo": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "NOMBRE_CENTRO_COSTO": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "ordenes_siga.tipo_bien": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ORDENES_SIGA",
+			          "ConceptualProperty": "TIPO_BIEN"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tipo bien": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "TIPO_BIEN": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "ordenes_siga.nro_me": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ORDENES_SIGA",
+			          "ConceptualProperty": "NRO_MES"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nro me": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "NRO_MES": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "ordenes_siga.me": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ORDENES_SIGA",
+			          "ConceptualProperty": "MES"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "me": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "ordenes_siga.nro_ruc": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ORDENES_SIGA",
+			          "ConceptualProperty": "NRO_RUC"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nro ruc": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "NRO_RUC": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "ordenes_siga.nombre_prov": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ORDENES_SIGA",
+			          "ConceptualProperty": "NOMBRE_PROV"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nombre prov": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "NOMBRE_PROV": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "ordenes_siga.fecha_orden": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ORDENES_SIGA",
+			          "ConceptualProperty": "FECHA_ORDEN"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "fecha orden": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "FECHA_ORDEN": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "date": {
+			            "State": "Generated",
+			            "Weight": 0.7
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "ordenes_siga.moneda": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ORDENES_SIGA",
+			          "ConceptualProperty": "MONEDA"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "moneda": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "ordenes_siga.cant_item": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ORDENES_SIGA",
+			          "ConceptualProperty": "CANT_ITEM"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "cant item": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "CANT_ITEM": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "cant product": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "cant element": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "cant entry": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "cant article": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "cant object": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "cant piece": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "cant token": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "ordenes_siga.prec_unit_moneda": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ORDENES_SIGA",
+			          "ConceptualProperty": "PREC_UNIT_MONEDA"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "prec unit moneda": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "PREC_UNIT_MONEDA": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "prec module moneda": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "prec element moneda": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "prec entity moneda": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "prec group moneda": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "prec component moneda": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "prec constituent moneda": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "prec item moneda": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "prec part moneda": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "prec section moneda": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        }
+			      ]
+			    },
+			    "ordenes_siga.prec_tot_moneda": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ORDENES_SIGA",
+			          "ConceptualProperty": "PREC_TOT_MONEDA"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "prec tot moneda": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "PREC_TOT_MONEDA": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "ordenes_siga.prec_tot_sole": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ORDENES_SIGA",
+			          "ConceptualProperty": "PREC_TOT_SOLES"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "prec tot sole": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "PREC_TOT_SOLES": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "ordenes_siga.cant_depend": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ORDENES_SIGA",
+			          "ConceptualProperty": "CANT_DEPEND"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "cant depend": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "CANT_DEPEND": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "triteness depend": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "corniness depend": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "hypocrisy depend": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "insincerity depend": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "tokenism depend": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "humbug depend": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "lingo depend": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.451
+			          }
+			        },
+			        {
+			          "patois depend": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.451
+			          }
+			        }
+			      ]
+			    },
+			    "ordenes_siga.valor_depend": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ORDENES_SIGA",
+			          "ConceptualProperty": "VALOR_DEPEND"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "valor depend": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "VALOR_DEPEND": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "courage depend": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "bravery depend": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "heroism depend": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "fearlessness depend": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "boldness depend": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "gallantry depend": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "lionheartedness depend": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "pluck depend": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "spirit depend": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "nerve depend": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        }
+			      ]
+			    },
+			    "ordenes_siga.valor_soles_con_rebaja": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ORDENES_SIGA",
+			          "ConceptualProperty": "VALOR_SOLES_CON_REBAJA"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "valor soles con rebaja": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "valor sole con rebaja": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        },
+			        {
+			          "VALOR_SOLES_CON_REBAJA": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "ordenes_siga.valor_impto_sole": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ORDENES_SIGA",
+			          "ConceptualProperty": "VALOR_IMPTO_SOLES"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "valor impto sole": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "VALOR_IMPTO_SOLES": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "ordenes_siga.tipo_cambio": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ORDENES_SIGA",
+			          "ConceptualProperty": "TIPO_CAMBIO"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tipo cambio": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "TIPO_CAMBIO": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "ordenes_siga.estado_orden": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ORDENES_SIGA",
+			          "ConceptualProperty": "ESTADO_ORDEN"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "estado orden": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ESTADO_ORDEN": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "ordenes_siga.estado_siaf": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ORDENES_SIGA",
+			          "ConceptualProperty": "ESTADO_SIAF"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "estado siaf": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ESTADO_SIAF": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "ordenes_siga.tipo_proceso": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ORDENES_SIGA",
+			          "ConceptualProperty": "TIPO_PROCESO"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tipo proceso": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "TIPO_PROCESO": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "ordenes_siga.tipo_proceso_nombre": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ORDENES_SIGA",
+			          "ConceptualProperty": "TIPO_PROCESO_NOMBRE"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tipo proceso nombre": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "TIPO_PROCESO_NOMBRE": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "ordenes_siga.glosa_orden": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ORDENES_SIGA",
+			          "ConceptualProperty": "GLOSA_ORDEN"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "glosa orden": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "GLOSA_ORDEN": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "GLOSA": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "ordenes_siga.codigo_item": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ORDENES_SIGA",
+			          "ConceptualProperty": "CODIGO_ITEM"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "codigo item": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "CODIGO_ITEM": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "codigo product": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "codigo element": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "codigo entry": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "codigo article": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "codigo object": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "codigo piece": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "codigo token": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "ordenes_siga.nombre_item": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ORDENES_SIGA",
+			          "ConceptualProperty": "NOMBRE_ITEM"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nombre item": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "NOMBRE_ITEM": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "nombre product": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "nombre element": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "nombre entry": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "nombre article": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "nombre object": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "nombre piece": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "nombre token": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "ordenes_siga.unidad_medida": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ORDENES_SIGA",
+			          "ConceptualProperty": "UNIDAD_MEDIDA"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "unidad medida": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "UNIDAD_MEDIDA": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "ordenes_siga.nro_ccmn": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ORDENES_SIGA",
+			          "ConceptualProperty": "NRO_CCMN"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nro ccmn": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "NRO_CCMN": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "ordenes_siga.fuente_financiamiento": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ORDENES_SIGA",
+			          "ConceptualProperty": "FUENTE_FINANCIAMIENTO"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "fuente financiamiento": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "FUENTE_FINANCIAMIENTO": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "ordenes_siga.meta": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ORDENES_SIGA",
+			          "ConceptualProperty": "META"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "meta": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "ordenes_siga.id_clasificador": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ORDENES_SIGA",
+			          "ConceptualProperty": "ID_CLASIFICADOR"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "id clasificador": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ID_CLASIFICADOR": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "identification clasificador": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identity clasificador": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identifier clasificador": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "credential clasificador": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "ordenes_siga.clasificador": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ORDENES_SIGA",
+			          "ConceptualProperty": "CLASIFICADOR"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "clasificador": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "ordenes_siga.certificado_siga": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ORDENES_SIGA",
+			          "ConceptualProperty": "CERTIFICADO_SIGA"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "certificado siga": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "CERTIFICADO_SIGA": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "ordenes_siga.nro_ccp": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ORDENES_SIGA",
+			          "ConceptualProperty": "NRO_CCP"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nro ccp": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "NRO_CCP": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "ordenes_siga.estado_ccp": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ORDENES_SIGA",
+			          "ConceptualProperty": "ESTADO_CCP"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "estado ccp": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ESTADO_CCP": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "ordenes_siga.recepcion": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ORDENES_SIGA",
+			          "ConceptualProperty": "RECEPCION"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "recepcion": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "ordenes_siga.plazo_entrega_dias": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ORDENES_SIGA",
+			          "ConceptualProperty": "PLAZO_ENTREGA_DIAS"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "plazo entrega dias": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "PLAZO_ENTREGA_DIAS": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "ordenes_siga.codigo_usuario": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ORDENES_SIGA",
+			          "ConceptualProperty": "CODIGO_USUARIO"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "codigo usuario": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "CODIGO_USUARIO": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "ordenes_siga.nombre_especialista": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ORDENES_SIGA",
+			          "ConceptualProperty": "NOMBRE_ESPECIALISTA"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nombre especialista": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "NOMBRE_ESPECIALISTA": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "ordenes_siga.nro_orden": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ORDENES_SIGA",
+			          "ConceptualProperty": "NRO_ORDEN"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nro orden": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "NRO_ORDEN": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "ordenes_siga.expediente_siaf": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ORDENES_SIGA",
+			          "ConceptualProperty": "EXPEDIENTE_SIAF"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "expediente siaf": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "EXPEDIENTE_SIAF": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "ordenes_siga.unidad_organica_desc": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ORDENES_SIGA",
+			          "ConceptualProperty": "UNIDAD ORGANICA DESC"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "unidad organica desc": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "unidad organica description": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "UNIDAD ORGÁNICA": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "medida": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MEDIDAS"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "medida": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medida.column_1": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MEDIDAS",
+			          "ConceptualProperty": "Column1"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "column 1": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Column1": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "medida.cant_ordenes": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MEDIDAS",
+			          "ConceptualProperty": "CANT ORDENES"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "cant ordenes": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medida.cant_os": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MEDIDAS",
+			          "ConceptualProperty": "CANT OS"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "cant os": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "os": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        }
+			      ]
+			    },
+			    "medida.cant__oc": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MEDIDAS",
+			          "ConceptualProperty": "CANT  OC"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "cant  oc": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "cant oc": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "oc": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        }
+			      ]
+			    },
+			    "titulo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "TITULOS"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "titulo": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "titulo.column_1": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "TITULOS",
+			          "ConceptualProperty": "Column1"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "column 1": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Column1": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "calendario": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CALENDARIO"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "calendario": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "calendario.fecha": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CALENDARIO",
+			          "ConceptualProperty": "Fecha"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "fecha": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "date": {
+			            "State": "Generated",
+			            "Weight": 0.7
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "calendario.fecha.date_hierarchy": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CALENDARIO",
+			          "VariationSource": "Fecha",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Date Hierarchy"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "fecha date hierarchy": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "date hierarchy": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "calendario.fecha.year": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CALENDARIO",
+			          "VariationSource": "Fecha",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Date Hierarchy",
+			          "HierarchyLevel": "Year"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "fecha year": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "year": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "fecha yr": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "yr": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "calendario.fecha.quarter": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CALENDARIO",
+			          "VariationSource": "Fecha",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Date Hierarchy",
+			          "HierarchyLevel": "Quarter"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "fecha quarter": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "quarter": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "fecha qtr": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.833
+			          }
+			        },
+			        {
+			          "qtr": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.818
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "calendario.fecha.month": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CALENDARIO",
+			          "VariationSource": "Fecha",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Date Hierarchy",
+			          "HierarchyLevel": "Month"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "fecha month": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "month": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "fecha mth": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "mth": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "calendario.fecha.day": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CALENDARIO",
+			          "VariationSource": "Fecha",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Date Hierarchy",
+			          "HierarchyLevel": "Day"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "fecha day": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "day": {
+			            "State": "Generated"
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "calendario.año": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CALENDARIO",
+			          "ConceptualProperty": "Año"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "año": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "calendario.trimestre": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CALENDARIO",
+			          "ConceptualProperty": "Trimestre"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "trimestre": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "calendario.trimestre_prefijo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CALENDARIO",
+			          "ConceptualProperty": "Trimestre Prefijo"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "trimestre prefijo": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "calendario.mes_número": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CALENDARIO",
+			          "ConceptualProperty": "Mes Número"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "mes número": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "me número": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        }
+			      ]
+			    },
+			    "calendario.mes_nombre": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CALENDARIO",
+			          "ConceptualProperty": "Mes Nombre"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "mes nombre": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "me nombre": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        }
+			      ]
+			    },
+			    "calendario.DS_número": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CALENDARIO",
+			          "ConceptualProperty": "DS Número"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "DS número": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "calendario.DS_nombre": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CALENDARIO",
+			          "ConceptualProperty": "DS Nombre"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "DS nombre": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "calendario.día": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CALENDARIO",
+			          "ConceptualProperty": "Día"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "día": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "calendario.semana": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CALENDARIO",
+			          "ConceptualProperty": "Semana"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "semana": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medida.valor_total_s__": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MEDIDAS",
+			          "ConceptualProperty": "VALOR TOTAL S/."
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "valor total s/.": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "valor total s": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "s": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "total s": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "valor total s .": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "valor aggregate s/.": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.605
+			          }
+			        },
+			        {
+			          "valor overall s/.": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.605
+			          }
+			        },
+			        {
+			          "valor aggregate s .": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "valor overall s .": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "valor aggregate s": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "valor overall s": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "aggregate s": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "overall s": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "medida.valor_total_os": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MEDIDAS",
+			          "ConceptualProperty": "VALOR TOTAL OS"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "valor total os": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "os": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "total os": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "valor aggregate os": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "valor overall os": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "aggregate os": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "overall os": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "medida.valor_total_oc": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MEDIDAS",
+			          "ConceptualProperty": "VALOR TOTAL OC"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "valor total oc": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "oc": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "total oc": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "valor aggregate oc": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "valor overall oc": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "aggregate oc": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "overall oc": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "parametro_medida": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ParametroMedida"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "parametro medida": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ParametroMedida": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "parametro_medida.parametro_medida": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ParametroMedida",
+			          "ConceptualProperty": "ParametroMedida"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "parametro medida": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "parametro medida name": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ParametroMedida": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ],
+			      "NameType": "Name"
+			    },
+			    "parametro_medida.ParametroMedida_field": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ParametroMedida",
+			          "ConceptualProperty": "ParametroMedida Fields"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "ParametroMedida field": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "parametromedida arena": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "parametromedida turf": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "parametromedida ground": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "parametromedida pitch": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "parametromedida park": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "parametromedida meadow": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "parametromedida grassland": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "parametromedida lea": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "parametromedida pasture": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "parametromedida countryside": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        }
+			      ]
+			    },
+			    "parametro_medida.ParametroMedida_order": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ParametroMedida",
+			          "ConceptualProperty": "ParametroMedida Order"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "ParametroMedida order": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "parametromedida instruction": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "parametromedida direction": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "parametromedida edict": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "parametromedida command": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "parametromedida directive": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "parametromedida demand": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "parametromedida mandate": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "parametromedida imperative": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "parametromedida stability": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "parametromedida harmony": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        }
+			      ]
+			    },
+			    "ordenes_siga.tipo_bien_desc": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ORDENES_SIGA",
+			          "ConceptualProperty": "TIPO BIEN DESC"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tipo bien desc": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "tipo bien description": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "TIPO BIEN": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "ordenes_siga.proveedor_nombre": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ORDENES_SIGA",
+			          "ConceptualProperty": "PROVEEDOR NOMBRE"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "proveedor nombre": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "PROVEEDOR": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "ordenes_siga.item_desc": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ORDENES_SIGA",
+			          "ConceptualProperty": "ITEM DESC"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "item desc": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "item description": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "product desc": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "element desc": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "entry desc": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "article desc": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "object desc": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "piece desc": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "token desc": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "ITEM": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "medida.selected_indicador": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MEDIDAS",
+			          "ConceptualProperty": "SELECTED INDICADOR"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "selected indicador": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medida.titulo_dinamico_1": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MEDIDAS",
+			          "ConceptualProperty": "TITULO DINAMICO 1"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "titulo dinamico 1": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medida.titulo_dinamico_2": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MEDIDAS",
+			          "ConceptualProperty": "TITULO DINAMICO 2"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "titulo dinamico 2": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medida.titulo_dinamico_3": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MEDIDAS",
+			          "ConceptualProperty": "TITULO DINAMICO 3"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "titulo dinamico 3": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "titulo.titulo_1": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "TITULOS",
+			          "ConceptualProperty": "TITULO 1"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "titulo 1": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "calendario.mes_nombre_corto": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CALENDARIO",
+			          "ConceptualProperty": "Mes Nombre Corto"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "mes nombre corto": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "me nombre corto": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        }
+			      ]
+			    },
+			    "medida.fuente_de_datos_refresh": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MEDIDAS",
+			          "ConceptualProperty": "FUENTE DE DATOS REFRESH"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "fuente de datos refresh": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "titulo.titulo_2": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "TITULOS",
+			          "ConceptualProperty": "TITULO 2"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "titulo 2": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "titulo.titulo_0": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "TITULOS",
+			          "ConceptualProperty": "TITULO 0"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "titulo 0": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "refreshtime": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "REFRESHTIME"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "refreshtime": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "refreshtime.fecha": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "REFRESHTIME",
+			          "ConceptualProperty": "Fecha"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "fecha": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "date": {
+			            "State": "Generated",
+			            "Weight": 0.7
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "refreshtime.fecha.date_hierarchy": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "REFRESHTIME",
+			          "VariationSource": "Fecha",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Date Hierarchy"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "fecha date hierarchy": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "date hierarchy": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "refreshtime.fecha.year": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "REFRESHTIME",
+			          "VariationSource": "Fecha",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Date Hierarchy",
+			          "HierarchyLevel": "Year"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "fecha year": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "year": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "fecha yr": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "yr": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "refreshtime.fecha.quarter": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "REFRESHTIME",
+			          "VariationSource": "Fecha",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Date Hierarchy",
+			          "HierarchyLevel": "Quarter"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "fecha quarter": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "quarter": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "fecha qtr": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.833
+			          }
+			        },
+			        {
+			          "qtr": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.818
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "refreshtime.fecha.month": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "REFRESHTIME",
+			          "VariationSource": "Fecha",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Date Hierarchy",
+			          "HierarchyLevel": "Month"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "fecha month": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "month": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "fecha mth": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "mth": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "refreshtime.fecha.day": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "REFRESHTIME",
+			          "VariationSource": "Fecha",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Date Hierarchy",
+			          "HierarchyLevel": "Day"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "fecha day": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "day": {
+			            "State": "Generated"
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "ordenes_siga.numero_orden": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ORDENES_SIGA",
+			          "ConceptualProperty": "NUMERO ORDEN"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "numero orden": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medida.titulo_dinamico_4": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MEDIDAS",
+			          "ConceptualProperty": "TITULO DINAMICO 4"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "titulo dinamico 4": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medida.titulo_dinamico_5": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MEDIDAS",
+			          "ConceptualProperty": "TITULO DINAMICO 5"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "titulo dinamico 5": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    }
+			  },
+			  "Relationships": {
+			    "refreshtime_fecha_date_hierarchy_has_refreshtime_fecha_month": {
+			      "Binding": {
+			        "ConceptualEntity": "REFRESHTIME"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "refreshtime.fecha.date_hierarchy": {
+			          "Target": {
+			            "Entity": "refreshtime.fecha.date_hierarchy"
+			          }
+			        },
+			        "refreshtime.fecha.month": {
+			          "Target": {
+			            "Entity": "refreshtime.fecha.month"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "refreshtime.fecha.date_hierarchy"
+			            },
+			            "Object": {
+			              "Role": "refreshtime.fecha.month"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fecha_date_hierarchies_have_fecha_months"
+			        }
+			      ]
+			    },
+			    "refreshtime_fecha_date_hierarchy_has_refreshtime_fecha_quarter": {
+			      "Binding": {
+			        "ConceptualEntity": "REFRESHTIME"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "refreshtime.fecha.date_hierarchy": {
+			          "Target": {
+			            "Entity": "refreshtime.fecha.date_hierarchy"
+			          }
+			        },
+			        "refreshtime.fecha.quarter": {
+			          "Target": {
+			            "Entity": "refreshtime.fecha.quarter"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "refreshtime.fecha.date_hierarchy"
+			            },
+			            "Object": {
+			              "Role": "refreshtime.fecha.quarter"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fecha_date_hierarchies_have_fecha_quarters"
+			        }
+			      ]
+			    },
+			    "refreshtime_fecha_date_hierarchy_has_refreshtime_fecha_year": {
+			      "Binding": {
+			        "ConceptualEntity": "REFRESHTIME"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "refreshtime.fecha.date_hierarchy": {
+			          "Target": {
+			            "Entity": "refreshtime.fecha.date_hierarchy"
+			          }
+			        },
+			        "refreshtime.fecha.year": {
+			          "Target": {
+			            "Entity": "refreshtime.fecha.year"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "refreshtime.fecha.date_hierarchy"
+			            },
+			            "Object": {
+			              "Role": "refreshtime.fecha.year"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fecha_date_hierarchies_have_fecha_years"
+			        }
+			      ]
+			    },
+			    "refreshtime_fecha_has_date_hierarchy": {
+			      "Binding": {
+			        "ConceptualEntity": "REFRESHTIME"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "refreshtime.fecha": {
+			          "Target": {
+			            "Entity": "refreshtime.fecha"
+			          }
+			        },
+			        "refreshtime.fecha.date_hierarchy": {
+			          "Target": {
+			            "Entity": "refreshtime.fecha.date_hierarchy"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "refreshtime.fecha"
+			            },
+			            "Object": {
+			              "Role": "refreshtime.fecha.date_hierarchy"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fechas_have_fecha_date_hierarchies"
+			        }
+			      ]
+			    },
+			    "calendario_fecha_date_hierarchy_has_calendario_fecha_day": {
+			      "Binding": {
+			        "ConceptualEntity": "CALENDARIO"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "calendario.fecha.date_hierarchy": {
+			          "Target": {
+			            "Entity": "calendario.fecha.date_hierarchy"
+			          }
+			        },
+			        "calendario.fecha.day": {
+			          "Target": {
+			            "Entity": "calendario.fecha.day"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "calendario.fecha.date_hierarchy"
+			            },
+			            "Object": {
+			              "Role": "calendario.fecha.day"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fecha_date_hierarchies_have_fecha_days"
+			        }
+			      ]
+			    },
+			    "calendario_fecha_date_hierarchy_has_calendario_fecha_month": {
+			      "Binding": {
+			        "ConceptualEntity": "CALENDARIO"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "calendario.fecha.date_hierarchy": {
+			          "Target": {
+			            "Entity": "calendario.fecha.date_hierarchy"
+			          }
+			        },
+			        "calendario.fecha.month": {
+			          "Target": {
+			            "Entity": "calendario.fecha.month"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "calendario.fecha.date_hierarchy"
+			            },
+			            "Object": {
+			              "Role": "calendario.fecha.month"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fecha_date_hierarchies_have_fecha_months1"
+			        }
+			      ]
+			    },
+			    "calendario_fecha_date_hierarchy_has_calendario_fecha_quarter": {
+			      "Binding": {
+			        "ConceptualEntity": "CALENDARIO"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "calendario.fecha.date_hierarchy": {
+			          "Target": {
+			            "Entity": "calendario.fecha.date_hierarchy"
+			          }
+			        },
+			        "calendario.fecha.quarter": {
+			          "Target": {
+			            "Entity": "calendario.fecha.quarter"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "calendario.fecha.date_hierarchy"
+			            },
+			            "Object": {
+			              "Role": "calendario.fecha.quarter"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fecha_date_hierarchies_have_fecha_quarters1"
+			        }
+			      ]
+			    },
+			    "calendario_fecha_date_hierarchy_has_calendario_fecha_year": {
+			      "Binding": {
+			        "ConceptualEntity": "CALENDARIO"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "calendario.fecha.date_hierarchy": {
+			          "Target": {
+			            "Entity": "calendario.fecha.date_hierarchy"
+			          }
+			        },
+			        "calendario.fecha.year": {
+			          "Target": {
+			            "Entity": "calendario.fecha.year"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "calendario.fecha.date_hierarchy"
+			            },
+			            "Object": {
+			              "Role": "calendario.fecha.year"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fecha_date_hierarchies_have_fecha_years1"
+			        }
+			      ]
+			    },
+			    "calendario_fecha_has_date_hierarchy": {
+			      "Binding": {
+			        "ConceptualEntity": "CALENDARIO"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "calendario.fecha": {
+			          "Target": {
+			            "Entity": "calendario.fecha"
+			          }
+			        },
+			        "calendario.fecha.date_hierarchy": {
+			          "Target": {
+			            "Entity": "calendario.fecha.date_hierarchy"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "calendario.fecha"
+			            },
+			            "Object": {
+			              "Role": "calendario.fecha.date_hierarchy"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fechas_have_fecha_date_hierarchies1"
+			        }
+			      ]
+			    },
+			    "ordenes_siga_has_calendario": {
+			      "Binding": {
+			        "ConceptualEntity": "ORDENES_SIGA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ordenes_siga": {
+			          "Target": {
+			            "Entity": "ordenes_siga"
+			          }
+			        },
+			        "calendario": {
+			          "Target": {
+			            "Entity": "calendario"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ordenes_siga"
+			            },
+			            "Object": {
+			              "Role": "calendario"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ordenes_sigas_have_calendarios"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "calendario"
+			            },
+			            "Object": {
+			              "Role": "ordenes_siga"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "calendarios_have_ordenes_sigas"
+			        }
+			      ]
+			    },
+			    "medida_has_titulo_dinamico_5": {
+			      "Binding": {
+			        "ConceptualEntity": "MEDIDAS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "medida": {
+			          "Target": {
+			            "Entity": "medida"
+			          }
+			        },
+			        "medida.titulo_dinamico_5": {
+			          "Target": {
+			            "Entity": "medida.titulo_dinamico_5"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "medida"
+			            },
+			            "Object": {
+			              "Role": "medida.titulo_dinamico_5"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "medidas_have_titulo_dinamico_5"
+			        }
+			      ]
+			    },
+			    "medida_has_titulo_dinamico_4": {
+			      "Binding": {
+			        "ConceptualEntity": "MEDIDAS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "medida": {
+			          "Target": {
+			            "Entity": "medida"
+			          }
+			        },
+			        "medida.titulo_dinamico_4": {
+			          "Target": {
+			            "Entity": "medida.titulo_dinamico_4"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "medida"
+			            },
+			            "Object": {
+			              "Role": "medida.titulo_dinamico_4"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "medidas_have_titulo_dinamico_4"
+			        }
+			      ]
+			    },
+			    "ordenes_siga_has_numero_orden": {
+			      "Binding": {
+			        "ConceptualEntity": "ORDENES_SIGA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ordenes_siga": {
+			          "Target": {
+			            "Entity": "ordenes_siga"
+			          }
+			        },
+			        "ordenes_siga.numero_orden": {
+			          "Target": {
+			            "Entity": "ordenes_siga.numero_orden"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ordenes_siga"
+			            },
+			            "Object": {
+			              "Role": "ordenes_siga.numero_orden"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ordenes_sigas_have_numero_ordens"
+			        }
+			      ]
+			    },
+			    "refreshtime_has_fecha": {
+			      "Binding": {
+			        "ConceptualEntity": "REFRESHTIME"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "refreshtime": {
+			          "Target": {
+			            "Entity": "refreshtime"
+			          }
+			        },
+			        "refreshtime.fecha": {
+			          "Target": {
+			            "Entity": "refreshtime.fecha"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "refreshtime"
+			            },
+			            "Object": {
+			              "Role": "refreshtime.fecha"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "refreshtimes_have_fechas"
+			        }
+			      ]
+			    },
+			    "titulo_has_titulo_0": {
+			      "Binding": {
+			        "ConceptualEntity": "TITULOS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "titulo": {
+			          "Target": {
+			            "Entity": "titulo"
+			          }
+			        },
+			        "titulo.titulo_0": {
+			          "Target": {
+			            "Entity": "titulo.titulo_0"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "titulo"
+			            },
+			            "Object": {
+			              "Role": "titulo.titulo_0"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "titulos_have_titulo_0"
+			        }
+			      ]
+			    },
+			    "titulo_has_titulo_2": {
+			      "Binding": {
+			        "ConceptualEntity": "TITULOS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "titulo": {
+			          "Target": {
+			            "Entity": "titulo"
+			          }
+			        },
+			        "titulo.titulo_2": {
+			          "Target": {
+			            "Entity": "titulo.titulo_2"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "titulo"
+			            },
+			            "Object": {
+			              "Role": "titulo.titulo_2"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "titulos_have_titulo_2"
+			        }
+			      ]
+			    },
+			    "refreshtime_has_medida_fuente_de_datos_refresh": {
+			      "Binding": {
+			        "ConceptualEntity": "REFRESHTIME"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "refreshtime": {
+			          "Target": {
+			            "Entity": "refreshtime"
+			          }
+			        },
+			        "medida.fuente_de_datos_refresh": {
+			          "Target": {
+			            "Entity": "medida.fuente_de_datos_refresh"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "refreshtime"
+			            },
+			            "Object": {
+			              "Role": "medida.fuente_de_datos_refresh"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "refreshtimes_have_fuente_de_datos_refresh"
+			        }
+			      ]
+			    },
+			    "calendario_has_mes_nombre_corto": {
+			      "Binding": {
+			        "ConceptualEntity": "CALENDARIO"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "calendario": {
+			          "Target": {
+			            "Entity": "calendario"
+			          }
+			        },
+			        "calendario.mes_nombre_corto": {
+			          "Target": {
+			            "Entity": "calendario.mes_nombre_corto"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "calendario"
+			            },
+			            "Object": {
+			              "Role": "calendario.mes_nombre_corto"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "calendarios_have_mes_nombre_cortos"
+			        }
+			      ]
+			    },
+			    "titulo_has_titulo_1": {
+			      "Binding": {
+			        "ConceptualEntity": "TITULOS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "titulo": {
+			          "Target": {
+			            "Entity": "titulo"
+			          }
+			        },
+			        "titulo.titulo_1": {
+			          "Target": {
+			            "Entity": "titulo.titulo_1"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "titulo"
+			            },
+			            "Object": {
+			              "Role": "titulo.titulo_1"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "titulos_have_titulo_1"
+			        }
+			      ]
+			    },
+			    "medida_has_titulo_dinamico_3": {
+			      "Binding": {
+			        "ConceptualEntity": "MEDIDAS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "medida": {
+			          "Target": {
+			            "Entity": "medida"
+			          }
+			        },
+			        "medida.titulo_dinamico_3": {
+			          "Target": {
+			            "Entity": "medida.titulo_dinamico_3"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "medida"
+			            },
+			            "Object": {
+			              "Role": "medida.titulo_dinamico_3"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "medidas_have_titulo_dinamico_3"
+			        }
+			      ]
+			    },
+			    "medida_has_titulo_dinamico_2": {
+			      "Binding": {
+			        "ConceptualEntity": "MEDIDAS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "medida": {
+			          "Target": {
+			            "Entity": "medida"
+			          }
+			        },
+			        "medida.titulo_dinamico_2": {
+			          "Target": {
+			            "Entity": "medida.titulo_dinamico_2"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "medida"
+			            },
+			            "Object": {
+			              "Role": "medida.titulo_dinamico_2"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "medidas_have_titulo_dinamico_2"
+			        }
+			      ]
+			    },
+			    "medida_has_titulo_dinamico_1": {
+			      "Binding": {
+			        "ConceptualEntity": "MEDIDAS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "medida": {
+			          "Target": {
+			            "Entity": "medida"
+			          }
+			        },
+			        "medida.titulo_dinamico_1": {
+			          "Target": {
+			            "Entity": "medida.titulo_dinamico_1"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "medida"
+			            },
+			            "Object": {
+			              "Role": "medida.titulo_dinamico_1"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "medidas_have_titulo_dinamico_1"
+			        }
+			      ]
+			    },
+			    "medida_has_selected_indicador": {
+			      "Binding": {
+			        "ConceptualEntity": "MEDIDAS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "medida": {
+			          "Target": {
+			            "Entity": "medida"
+			          }
+			        },
+			        "medida.selected_indicador": {
+			          "Target": {
+			            "Entity": "medida.selected_indicador"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "medida"
+			            },
+			            "Object": {
+			              "Role": "medida.selected_indicador"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "medidas_have_selected_indicador"
+			        }
+			      ]
+			    },
+			    "ordenes_siga_has_item_desc": {
+			      "Binding": {
+			        "ConceptualEntity": "ORDENES_SIGA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ordenes_siga": {
+			          "Target": {
+			            "Entity": "ordenes_siga"
+			          }
+			        },
+			        "ordenes_siga.item_desc": {
+			          "Target": {
+			            "Entity": "ordenes_siga.item_desc"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ordenes_siga"
+			            },
+			            "Object": {
+			              "Role": "ordenes_siga.item_desc"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ordenes_sigas_have_item_descs"
+			        }
+			      ]
+			    },
+			    "ordenes_siga_has_proveedor_nombre": {
+			      "Binding": {
+			        "ConceptualEntity": "ORDENES_SIGA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ordenes_siga": {
+			          "Target": {
+			            "Entity": "ordenes_siga"
+			          }
+			        },
+			        "ordenes_siga.proveedor_nombre": {
+			          "Target": {
+			            "Entity": "ordenes_siga.proveedor_nombre"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ordenes_siga"
+			            },
+			            "Object": {
+			              "Role": "ordenes_siga.proveedor_nombre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ordenes_sigas_have_proveedor_nombres"
+			        }
+			      ]
+			    },
+			    "ordenes_siga_has_tipo_bien_desc": {
+			      "Binding": {
+			        "ConceptualEntity": "ORDENES_SIGA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ordenes_siga": {
+			          "Target": {
+			            "Entity": "ordenes_siga"
+			          }
+			        },
+			        "ordenes_siga.tipo_bien_desc": {
+			          "Target": {
+			            "Entity": "ordenes_siga.tipo_bien_desc"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ordenes_siga"
+			            },
+			            "Object": {
+			              "Role": "ordenes_siga.tipo_bien_desc"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ordenes_sigas_have_tipo_bien_descs"
+			        }
+			      ]
+			    },
+			    "parametro_medida_has_parametro_medida": {
+			      "Binding": {
+			        "ConceptualEntity": "ParametroMedida"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "parametro_medida": {
+			          "Target": {
+			            "Entity": "parametro_medida"
+			          }
+			        },
+			        "parametro_medida.parametro_medida": {
+			          "Target": {
+			            "Entity": "parametro_medida.parametro_medida"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "parametro_medida"
+			            },
+			            "Object": {
+			              "Role": "parametro_medida.parametro_medida"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "parametro_medidas_have_parametro_medidas"
+			        },
+			        {
+			          "Name": {
+			            "Subject": {
+			              "Role": "parametro_medida"
+			            },
+			            "Name": {
+			              "Role": "parametro_medida.parametro_medida"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "parametro_medidas_are_names_IDs_of_parametro_medidas"
+			        }
+			      ]
+			    },
+			    "ordenes_siga_has_medida_valor_total_oc": {
+			      "Binding": {
+			        "ConceptualEntity": "ORDENES_SIGA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ordenes_siga": {
+			          "Target": {
+			            "Entity": "ordenes_siga"
+			          }
+			        },
+			        "medida.valor_total_oc": {
+			          "Target": {
+			            "Entity": "medida.valor_total_oc"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ordenes_siga"
+			            },
+			            "Object": {
+			              "Role": "medida.valor_total_oc"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ordenes_sigas_have_valor_total_oc"
+			        }
+			      ]
+			    },
+			    "ordenes_siga_has_medida_valor_total_os": {
+			      "Binding": {
+			        "ConceptualEntity": "ORDENES_SIGA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ordenes_siga": {
+			          "Target": {
+			            "Entity": "ordenes_siga"
+			          }
+			        },
+			        "medida.valor_total_os": {
+			          "Target": {
+			            "Entity": "medida.valor_total_os"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ordenes_siga"
+			            },
+			            "Object": {
+			              "Role": "medida.valor_total_os"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ordenes_sigas_have_valor_total_os"
+			        }
+			      ]
+			    },
+			    "ordenes_siga_has_medida_valor_total_s__": {
+			      "Binding": {
+			        "ConceptualEntity": "ORDENES_SIGA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ordenes_siga": {
+			          "Target": {
+			            "Entity": "ordenes_siga"
+			          }
+			        },
+			        "medida.valor_total_s__": {
+			          "Target": {
+			            "Entity": "medida.valor_total_s__"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ordenes_siga"
+			            },
+			            "Object": {
+			              "Role": "medida.valor_total_s__"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ordenes_sigas_have_valor_total_s__"
+			        }
+			      ]
+			    },
+			    "calendario_has_semana": {
+			      "Binding": {
+			        "ConceptualEntity": "CALENDARIO"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "calendario": {
+			          "Target": {
+			            "Entity": "calendario"
+			          }
+			        },
+			        "calendario.semana": {
+			          "Target": {
+			            "Entity": "calendario.semana"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "calendario"
+			            },
+			            "Object": {
+			              "Role": "calendario.semana"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "calendarios_have_semanas"
+			        }
+			      ]
+			    },
+			    "calendario_has_día": {
+			      "Binding": {
+			        "ConceptualEntity": "CALENDARIO"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "calendario": {
+			          "Target": {
+			            "Entity": "calendario"
+			          }
+			        },
+			        "calendario.día": {
+			          "Target": {
+			            "Entity": "calendario.día"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "calendario"
+			            },
+			            "Object": {
+			              "Role": "calendario.día"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "calendarios_have_días"
+			        }
+			      ]
+			    },
+			    "calendario_has_DS_nombre": {
+			      "Binding": {
+			        "ConceptualEntity": "CALENDARIO"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "calendario": {
+			          "Target": {
+			            "Entity": "calendario"
+			          }
+			        },
+			        "calendario.DS_nombre": {
+			          "Target": {
+			            "Entity": "calendario.DS_nombre"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "calendario"
+			            },
+			            "Object": {
+			              "Role": "calendario.DS_nombre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "calendarios_have_DS_nombres"
+			        }
+			      ]
+			    },
+			    "calendario_has_DS_número": {
+			      "Binding": {
+			        "ConceptualEntity": "CALENDARIO"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "calendario": {
+			          "Target": {
+			            "Entity": "calendario"
+			          }
+			        },
+			        "calendario.DS_número": {
+			          "Target": {
+			            "Entity": "calendario.DS_número"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "calendario"
+			            },
+			            "Object": {
+			              "Role": "calendario.DS_número"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "calendarios_have_DS_números"
+			        }
+			      ]
+			    },
+			    "calendario_has_mes_nombre": {
+			      "Binding": {
+			        "ConceptualEntity": "CALENDARIO"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "calendario": {
+			          "Target": {
+			            "Entity": "calendario"
+			          }
+			        },
+			        "calendario.mes_nombre": {
+			          "Target": {
+			            "Entity": "calendario.mes_nombre"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "calendario"
+			            },
+			            "Object": {
+			              "Role": "calendario.mes_nombre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "calendarios_have_mes_nombres"
+			        }
+			      ]
+			    },
+			    "calendario_has_mes_número": {
+			      "Binding": {
+			        "ConceptualEntity": "CALENDARIO"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "calendario": {
+			          "Target": {
+			            "Entity": "calendario"
+			          }
+			        },
+			        "calendario.mes_número": {
+			          "Target": {
+			            "Entity": "calendario.mes_número"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "calendario"
+			            },
+			            "Object": {
+			              "Role": "calendario.mes_número"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "calendarios_have_mes_números"
+			        }
+			      ]
+			    },
+			    "calendario_has_trimestre_prefijo": {
+			      "Binding": {
+			        "ConceptualEntity": "CALENDARIO"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "calendario": {
+			          "Target": {
+			            "Entity": "calendario"
+			          }
+			        },
+			        "calendario.trimestre_prefijo": {
+			          "Target": {
+			            "Entity": "calendario.trimestre_prefijo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "calendario"
+			            },
+			            "Object": {
+			              "Role": "calendario.trimestre_prefijo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "calendarios_have_trimestre_prefijos"
+			        }
+			      ]
+			    },
+			    "calendario_has_trimestre": {
+			      "Binding": {
+			        "ConceptualEntity": "CALENDARIO"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "calendario": {
+			          "Target": {
+			            "Entity": "calendario"
+			          }
+			        },
+			        "calendario.trimestre": {
+			          "Target": {
+			            "Entity": "calendario.trimestre"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "calendario"
+			            },
+			            "Object": {
+			              "Role": "calendario.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "calendarios_have_trimestres"
+			        }
+			      ]
+			    },
+			    "calendario_has_año": {
+			      "Binding": {
+			        "ConceptualEntity": "CALENDARIO"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "calendario": {
+			          "Target": {
+			            "Entity": "calendario"
+			          }
+			        },
+			        "calendario.año": {
+			          "Target": {
+			            "Entity": "calendario.año"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "calendario"
+			            },
+			            "Object": {
+			              "Role": "calendario.año"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "calendarios_have_años"
+			        }
+			      ]
+			    },
+			    "calendario_has_fecha": {
+			      "Binding": {
+			        "ConceptualEntity": "CALENDARIO"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "calendario": {
+			          "Target": {
+			            "Entity": "calendario"
+			          }
+			        },
+			        "calendario.fecha": {
+			          "Target": {
+			            "Entity": "calendario.fecha"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "calendario"
+			            },
+			            "Object": {
+			              "Role": "calendario.fecha"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "calendarios_have_fechas"
+			        }
+			      ]
+			    },
+			    "titulo_has_column_1": {
+			      "Binding": {
+			        "ConceptualEntity": "TITULOS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "titulo": {
+			          "Target": {
+			            "Entity": "titulo"
+			          }
+			        },
+			        "titulo.column_1": {
+			          "Target": {
+			            "Entity": "titulo.column_1"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "titulo"
+			            },
+			            "Object": {
+			              "Role": "titulo.column_1"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "titulos_have_column_1"
+			        }
+			      ]
+			    },
+			    "ordenes_siga_has_medida_cant__oc": {
+			      "Binding": {
+			        "ConceptualEntity": "ORDENES_SIGA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ordenes_siga": {
+			          "Target": {
+			            "Entity": "ordenes_siga"
+			          }
+			        },
+			        "medida.cant__oc": {
+			          "Target": {
+			            "Entity": "medida.cant__oc"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ordenes_siga"
+			            },
+			            "Object": {
+			              "Role": "medida.cant__oc"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ordenes_sigas_have_cant__oc"
+			        }
+			      ]
+			    },
+			    "ordenes_siga_has_medida_cant_os": {
+			      "Binding": {
+			        "ConceptualEntity": "ORDENES_SIGA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ordenes_siga": {
+			          "Target": {
+			            "Entity": "ordenes_siga"
+			          }
+			        },
+			        "medida.cant_os": {
+			          "Target": {
+			            "Entity": "medida.cant_os"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ordenes_siga"
+			            },
+			            "Object": {
+			              "Role": "medida.cant_os"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ordenes_sigas_have_cant_os"
+			        }
+			      ]
+			    },
+			    "ordenes_siga_has_medida_cant_ordenes": {
+			      "Binding": {
+			        "ConceptualEntity": "ORDENES_SIGA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ordenes_siga": {
+			          "Target": {
+			            "Entity": "ordenes_siga"
+			          }
+			        },
+			        "medida.cant_ordenes": {
+			          "Target": {
+			            "Entity": "medida.cant_ordenes"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ordenes_siga"
+			            },
+			            "Object": {
+			              "Role": "medida.cant_ordenes"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ordenes_sigas_have_cant_ordenes"
+			        }
+			      ]
+			    },
+			    "medida_has_column_1": {
+			      "Binding": {
+			        "ConceptualEntity": "MEDIDAS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "medida": {
+			          "Target": {
+			            "Entity": "medida"
+			          }
+			        },
+			        "medida.column_1": {
+			          "Target": {
+			            "Entity": "medida.column_1"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "medida"
+			            },
+			            "Object": {
+			              "Role": "medida.column_1"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "medidas_have_column_1"
+			        }
+			      ]
+			    },
+			    "ordenes_siga_has_unidad_organica_desc": {
+			      "Binding": {
+			        "ConceptualEntity": "ORDENES_SIGA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ordenes_siga": {
+			          "Target": {
+			            "Entity": "ordenes_siga"
+			          }
+			        },
+			        "ordenes_siga.unidad_organica_desc": {
+			          "Target": {
+			            "Entity": "ordenes_siga.unidad_organica_desc"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ordenes_siga"
+			            },
+			            "Object": {
+			              "Role": "ordenes_siga.unidad_organica_desc"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ordenes_sigas_have_unidad_organica_descs"
+			        }
+			      ]
+			    },
+			    "ordenes_siga_has_expediente_siaf": {
+			      "Binding": {
+			        "ConceptualEntity": "ORDENES_SIGA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ordenes_siga": {
+			          "Target": {
+			            "Entity": "ordenes_siga"
+			          }
+			        },
+			        "ordenes_siga.expediente_siaf": {
+			          "Target": {
+			            "Entity": "ordenes_siga.expediente_siaf"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ordenes_siga"
+			            },
+			            "Object": {
+			              "Role": "ordenes_siga.expediente_siaf"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ordenes_sigas_have_expediente_siafs"
+			        }
+			      ]
+			    },
+			    "ordenes_siga_has_nro_orden": {
+			      "Binding": {
+			        "ConceptualEntity": "ORDENES_SIGA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ordenes_siga": {
+			          "Target": {
+			            "Entity": "ordenes_siga"
+			          }
+			        },
+			        "ordenes_siga.nro_orden": {
+			          "Target": {
+			            "Entity": "ordenes_siga.nro_orden"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ordenes_siga"
+			            },
+			            "Object": {
+			              "Role": "ordenes_siga.nro_orden"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ordenes_sigas_have_nro_ordens"
+			        }
+			      ]
+			    },
+			    "ordenes_siga_has_nombre_especialista": {
+			      "Binding": {
+			        "ConceptualEntity": "ORDENES_SIGA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ordenes_siga": {
+			          "Target": {
+			            "Entity": "ordenes_siga"
+			          }
+			        },
+			        "ordenes_siga.nombre_especialista": {
+			          "Target": {
+			            "Entity": "ordenes_siga.nombre_especialista"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ordenes_siga"
+			            },
+			            "Object": {
+			              "Role": "ordenes_siga.nombre_especialista"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ordenes_sigas_have_nombre_especialistas"
+			        }
+			      ]
+			    },
+			    "ordenes_siga_has_codigo_usuario": {
+			      "Binding": {
+			        "ConceptualEntity": "ORDENES_SIGA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ordenes_siga": {
+			          "Target": {
+			            "Entity": "ordenes_siga"
+			          }
+			        },
+			        "ordenes_siga.codigo_usuario": {
+			          "Target": {
+			            "Entity": "ordenes_siga.codigo_usuario"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ordenes_siga"
+			            },
+			            "Object": {
+			              "Role": "ordenes_siga.codigo_usuario"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ordenes_sigas_have_codigo_usuarios"
+			        }
+			      ]
+			    },
+			    "ordenes_siga_has_plazo_entrega_dias": {
+			      "Binding": {
+			        "ConceptualEntity": "ORDENES_SIGA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ordenes_siga": {
+			          "Target": {
+			            "Entity": "ordenes_siga"
+			          }
+			        },
+			        "ordenes_siga.plazo_entrega_dias": {
+			          "Target": {
+			            "Entity": "ordenes_siga.plazo_entrega_dias"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ordenes_siga"
+			            },
+			            "Object": {
+			              "Role": "ordenes_siga.plazo_entrega_dias"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ordenes_sigas_have_plazo_entrega_dias"
+			        }
+			      ]
+			    },
+			    "ordenes_siga_has_recepcion": {
+			      "Binding": {
+			        "ConceptualEntity": "ORDENES_SIGA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ordenes_siga": {
+			          "Target": {
+			            "Entity": "ordenes_siga"
+			          }
+			        },
+			        "ordenes_siga.recepcion": {
+			          "Target": {
+			            "Entity": "ordenes_siga.recepcion"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ordenes_siga"
+			            },
+			            "Object": {
+			              "Role": "ordenes_siga.recepcion"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ordenes_sigas_have_recepcions"
+			        }
+			      ]
+			    },
+			    "ordenes_siga_has_estado_ccp": {
+			      "Binding": {
+			        "ConceptualEntity": "ORDENES_SIGA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ordenes_siga": {
+			          "Target": {
+			            "Entity": "ordenes_siga"
+			          }
+			        },
+			        "ordenes_siga.estado_ccp": {
+			          "Target": {
+			            "Entity": "ordenes_siga.estado_ccp"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ordenes_siga"
+			            },
+			            "Object": {
+			              "Role": "ordenes_siga.estado_ccp"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ordenes_sigas_have_estado_ccps"
+			        }
+			      ]
+			    },
+			    "ordenes_siga_has_nro_ccp": {
+			      "Binding": {
+			        "ConceptualEntity": "ORDENES_SIGA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ordenes_siga": {
+			          "Target": {
+			            "Entity": "ordenes_siga"
+			          }
+			        },
+			        "ordenes_siga.nro_ccp": {
+			          "Target": {
+			            "Entity": "ordenes_siga.nro_ccp"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ordenes_siga"
+			            },
+			            "Object": {
+			              "Role": "ordenes_siga.nro_ccp"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ordenes_sigas_have_nro_ccps"
+			        }
+			      ]
+			    },
+			    "ordenes_siga_has_certificado_siga": {
+			      "Binding": {
+			        "ConceptualEntity": "ORDENES_SIGA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ordenes_siga": {
+			          "Target": {
+			            "Entity": "ordenes_siga"
+			          }
+			        },
+			        "ordenes_siga.certificado_siga": {
+			          "Target": {
+			            "Entity": "ordenes_siga.certificado_siga"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ordenes_siga"
+			            },
+			            "Object": {
+			              "Role": "ordenes_siga.certificado_siga"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ordenes_sigas_have_certificado_sigas"
+			        }
+			      ]
+			    },
+			    "ordenes_siga_has_clasificador": {
+			      "Binding": {
+			        "ConceptualEntity": "ORDENES_SIGA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ordenes_siga": {
+			          "Target": {
+			            "Entity": "ordenes_siga"
+			          }
+			        },
+			        "ordenes_siga.clasificador": {
+			          "Target": {
+			            "Entity": "ordenes_siga.clasificador"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ordenes_siga"
+			            },
+			            "Object": {
+			              "Role": "ordenes_siga.clasificador"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ordenes_sigas_have_clasificadors"
+			        }
+			      ]
+			    },
+			    "ordenes_siga_has_id_clasificador": {
+			      "Binding": {
+			        "ConceptualEntity": "ORDENES_SIGA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ordenes_siga": {
+			          "Target": {
+			            "Entity": "ordenes_siga"
+			          }
+			        },
+			        "ordenes_siga.id_clasificador": {
+			          "Target": {
+			            "Entity": "ordenes_siga.id_clasificador"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ordenes_siga"
+			            },
+			            "Object": {
+			              "Role": "ordenes_siga.id_clasificador"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ordenes_sigas_have_id_clasificadors"
+			        }
+			      ]
+			    },
+			    "ordenes_siga_has_meta": {
+			      "Binding": {
+			        "ConceptualEntity": "ORDENES_SIGA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ordenes_siga": {
+			          "Target": {
+			            "Entity": "ordenes_siga"
+			          }
+			        },
+			        "ordenes_siga.meta": {
+			          "Target": {
+			            "Entity": "ordenes_siga.meta"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ordenes_siga"
+			            },
+			            "Object": {
+			              "Role": "ordenes_siga.meta"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ordenes_sigas_have_meta"
+			        }
+			      ]
+			    },
+			    "ordenes_siga_has_fuente_financiamiento": {
+			      "Binding": {
+			        "ConceptualEntity": "ORDENES_SIGA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ordenes_siga": {
+			          "Target": {
+			            "Entity": "ordenes_siga"
+			          }
+			        },
+			        "ordenes_siga.fuente_financiamiento": {
+			          "Target": {
+			            "Entity": "ordenes_siga.fuente_financiamiento"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ordenes_siga"
+			            },
+			            "Object": {
+			              "Role": "ordenes_siga.fuente_financiamiento"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ordenes_sigas_have_fuente_financiamientos"
+			        }
+			      ]
+			    },
+			    "ordenes_siga_has_nro_ccmn": {
+			      "Binding": {
+			        "ConceptualEntity": "ORDENES_SIGA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ordenes_siga": {
+			          "Target": {
+			            "Entity": "ordenes_siga"
+			          }
+			        },
+			        "ordenes_siga.nro_ccmn": {
+			          "Target": {
+			            "Entity": "ordenes_siga.nro_ccmn"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ordenes_siga"
+			            },
+			            "Object": {
+			              "Role": "ordenes_siga.nro_ccmn"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ordenes_sigas_have_nro_ccmns"
+			        }
+			      ]
+			    },
+			    "ordenes_siga_has_unidad_medida": {
+			      "Binding": {
+			        "ConceptualEntity": "ORDENES_SIGA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ordenes_siga": {
+			          "Target": {
+			            "Entity": "ordenes_siga"
+			          }
+			        },
+			        "ordenes_siga.unidad_medida": {
+			          "Target": {
+			            "Entity": "ordenes_siga.unidad_medida"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ordenes_siga"
+			            },
+			            "Object": {
+			              "Role": "ordenes_siga.unidad_medida"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ordenes_sigas_have_unidad_medidas"
+			        }
+			      ]
+			    },
+			    "ordenes_siga_has_nombre_item": {
+			      "Binding": {
+			        "ConceptualEntity": "ORDENES_SIGA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ordenes_siga": {
+			          "Target": {
+			            "Entity": "ordenes_siga"
+			          }
+			        },
+			        "ordenes_siga.nombre_item": {
+			          "Target": {
+			            "Entity": "ordenes_siga.nombre_item"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ordenes_siga"
+			            },
+			            "Object": {
+			              "Role": "ordenes_siga.nombre_item"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ordenes_sigas_have_nombre_items"
+			        }
+			      ]
+			    },
+			    "ordenes_siga_has_codigo_item": {
+			      "Binding": {
+			        "ConceptualEntity": "ORDENES_SIGA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ordenes_siga": {
+			          "Target": {
+			            "Entity": "ordenes_siga"
+			          }
+			        },
+			        "ordenes_siga.codigo_item": {
+			          "Target": {
+			            "Entity": "ordenes_siga.codigo_item"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ordenes_siga"
+			            },
+			            "Object": {
+			              "Role": "ordenes_siga.codigo_item"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ordenes_sigas_have_codigo_items"
+			        }
+			      ]
+			    },
+			    "ordenes_siga_has_glosa_orden": {
+			      "Binding": {
+			        "ConceptualEntity": "ORDENES_SIGA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ordenes_siga": {
+			          "Target": {
+			            "Entity": "ordenes_siga"
+			          }
+			        },
+			        "ordenes_siga.glosa_orden": {
+			          "Target": {
+			            "Entity": "ordenes_siga.glosa_orden"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ordenes_siga"
+			            },
+			            "Object": {
+			              "Role": "ordenes_siga.glosa_orden"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ordenes_sigas_have_glosa_ordens"
+			        }
+			      ]
+			    },
+			    "ordenes_siga_has_tipo_proceso_nombre": {
+			      "Binding": {
+			        "ConceptualEntity": "ORDENES_SIGA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ordenes_siga": {
+			          "Target": {
+			            "Entity": "ordenes_siga"
+			          }
+			        },
+			        "ordenes_siga.tipo_proceso_nombre": {
+			          "Target": {
+			            "Entity": "ordenes_siga.tipo_proceso_nombre"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ordenes_siga"
+			            },
+			            "Object": {
+			              "Role": "ordenes_siga.tipo_proceso_nombre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ordenes_sigas_have_tipo_proceso_nombres"
+			        }
+			      ]
+			    },
+			    "ordenes_siga_has_tipo_proceso": {
+			      "Binding": {
+			        "ConceptualEntity": "ORDENES_SIGA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ordenes_siga": {
+			          "Target": {
+			            "Entity": "ordenes_siga"
+			          }
+			        },
+			        "ordenes_siga.tipo_proceso": {
+			          "Target": {
+			            "Entity": "ordenes_siga.tipo_proceso"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ordenes_siga"
+			            },
+			            "Object": {
+			              "Role": "ordenes_siga.tipo_proceso"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ordenes_sigas_have_tipo_procesos"
+			        }
+			      ]
+			    },
+			    "ordenes_siga_has_estado_siaf": {
+			      "Binding": {
+			        "ConceptualEntity": "ORDENES_SIGA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ordenes_siga": {
+			          "Target": {
+			            "Entity": "ordenes_siga"
+			          }
+			        },
+			        "ordenes_siga.estado_siaf": {
+			          "Target": {
+			            "Entity": "ordenes_siga.estado_siaf"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ordenes_siga"
+			            },
+			            "Object": {
+			              "Role": "ordenes_siga.estado_siaf"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ordenes_sigas_have_estado_siafs"
+			        }
+			      ]
+			    },
+			    "ordenes_siga_has_estado_orden": {
+			      "Binding": {
+			        "ConceptualEntity": "ORDENES_SIGA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ordenes_siga": {
+			          "Target": {
+			            "Entity": "ordenes_siga"
+			          }
+			        },
+			        "ordenes_siga.estado_orden": {
+			          "Target": {
+			            "Entity": "ordenes_siga.estado_orden"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ordenes_siga"
+			            },
+			            "Object": {
+			              "Role": "ordenes_siga.estado_orden"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ordenes_sigas_have_estado_ordens"
+			        }
+			      ]
+			    },
+			    "ordenes_siga_has_tipo_cambio": {
+			      "Binding": {
+			        "ConceptualEntity": "ORDENES_SIGA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ordenes_siga": {
+			          "Target": {
+			            "Entity": "ordenes_siga"
+			          }
+			        },
+			        "ordenes_siga.tipo_cambio": {
+			          "Target": {
+			            "Entity": "ordenes_siga.tipo_cambio"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ordenes_siga"
+			            },
+			            "Object": {
+			              "Role": "ordenes_siga.tipo_cambio"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ordenes_sigas_have_tipo_cambios"
+			        }
+			      ]
+			    },
+			    "ordenes_siga_has_valor_impto_sole": {
+			      "Binding": {
+			        "ConceptualEntity": "ORDENES_SIGA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ordenes_siga": {
+			          "Target": {
+			            "Entity": "ordenes_siga"
+			          }
+			        },
+			        "ordenes_siga.valor_impto_sole": {
+			          "Target": {
+			            "Entity": "ordenes_siga.valor_impto_sole"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ordenes_siga"
+			            },
+			            "Object": {
+			              "Role": "ordenes_siga.valor_impto_sole"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ordenes_sigas_have_valor_impto_soles"
+			        }
+			      ]
+			    },
+			    "ordenes_siga_has_valor_soles_con_rebaja": {
+			      "Binding": {
+			        "ConceptualEntity": "ORDENES_SIGA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ordenes_siga": {
+			          "Target": {
+			            "Entity": "ordenes_siga"
+			          }
+			        },
+			        "ordenes_siga.valor_soles_con_rebaja": {
+			          "Target": {
+			            "Entity": "ordenes_siga.valor_soles_con_rebaja"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ordenes_siga"
+			            },
+			            "Object": {
+			              "Role": "ordenes_siga.valor_soles_con_rebaja"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ordenes_sigas_have_valor_soles_con_rebajas"
+			        }
+			      ]
+			    },
+			    "ordenes_siga_has_valor_depend": {
+			      "Binding": {
+			        "ConceptualEntity": "ORDENES_SIGA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ordenes_siga": {
+			          "Target": {
+			            "Entity": "ordenes_siga"
+			          }
+			        },
+			        "ordenes_siga.valor_depend": {
+			          "Target": {
+			            "Entity": "ordenes_siga.valor_depend"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ordenes_siga"
+			            },
+			            "Object": {
+			              "Role": "ordenes_siga.valor_depend"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ordenes_sigas_have_valor_depend"
+			        }
+			      ]
+			    },
+			    "ordenes_siga_has_cant_depend": {
+			      "Binding": {
+			        "ConceptualEntity": "ORDENES_SIGA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ordenes_siga": {
+			          "Target": {
+			            "Entity": "ordenes_siga"
+			          }
+			        },
+			        "ordenes_siga.cant_depend": {
+			          "Target": {
+			            "Entity": "ordenes_siga.cant_depend"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ordenes_siga"
+			            },
+			            "Object": {
+			              "Role": "ordenes_siga.cant_depend"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ordenes_sigas_have_cant_depend"
+			        }
+			      ]
+			    },
+			    "ordenes_siga_has_prec_tot_sole": {
+			      "Binding": {
+			        "ConceptualEntity": "ORDENES_SIGA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ordenes_siga": {
+			          "Target": {
+			            "Entity": "ordenes_siga"
+			          }
+			        },
+			        "ordenes_siga.prec_tot_sole": {
+			          "Target": {
+			            "Entity": "ordenes_siga.prec_tot_sole"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ordenes_siga"
+			            },
+			            "Object": {
+			              "Role": "ordenes_siga.prec_tot_sole"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ordenes_sigas_have_prec_tot_soles"
+			        }
+			      ]
+			    },
+			    "ordenes_siga_has_prec_tot_moneda": {
+			      "Binding": {
+			        "ConceptualEntity": "ORDENES_SIGA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ordenes_siga": {
+			          "Target": {
+			            "Entity": "ordenes_siga"
+			          }
+			        },
+			        "ordenes_siga.prec_tot_moneda": {
+			          "Target": {
+			            "Entity": "ordenes_siga.prec_tot_moneda"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ordenes_siga"
+			            },
+			            "Object": {
+			              "Role": "ordenes_siga.prec_tot_moneda"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ordenes_sigas_have_prec_tot_monedas"
+			        }
+			      ]
+			    },
+			    "ordenes_siga_has_prec_unit_moneda": {
+			      "Binding": {
+			        "ConceptualEntity": "ORDENES_SIGA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ordenes_siga": {
+			          "Target": {
+			            "Entity": "ordenes_siga"
+			          }
+			        },
+			        "ordenes_siga.prec_unit_moneda": {
+			          "Target": {
+			            "Entity": "ordenes_siga.prec_unit_moneda"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ordenes_siga"
+			            },
+			            "Object": {
+			              "Role": "ordenes_siga.prec_unit_moneda"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ordenes_sigas_have_prec_unit_monedas"
+			        }
+			      ]
+			    },
+			    "ordenes_siga_has_cant_item": {
+			      "Binding": {
+			        "ConceptualEntity": "ORDENES_SIGA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ordenes_siga": {
+			          "Target": {
+			            "Entity": "ordenes_siga"
+			          }
+			        },
+			        "ordenes_siga.cant_item": {
+			          "Target": {
+			            "Entity": "ordenes_siga.cant_item"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ordenes_siga"
+			            },
+			            "Object": {
+			              "Role": "ordenes_siga.cant_item"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ordenes_sigas_have_cant_items"
+			        }
+			      ]
+			    },
+			    "ordenes_siga_has_moneda": {
+			      "Binding": {
+			        "ConceptualEntity": "ORDENES_SIGA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ordenes_siga": {
+			          "Target": {
+			            "Entity": "ordenes_siga"
+			          }
+			        },
+			        "ordenes_siga.moneda": {
+			          "Target": {
+			            "Entity": "ordenes_siga.moneda"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ordenes_siga"
+			            },
+			            "Object": {
+			              "Role": "ordenes_siga.moneda"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ordenes_sigas_have_monedas"
+			        }
+			      ]
+			    },
+			    "ordenes_siga_has_fecha_orden": {
+			      "Binding": {
+			        "ConceptualEntity": "ORDENES_SIGA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ordenes_siga": {
+			          "Target": {
+			            "Entity": "ordenes_siga"
+			          }
+			        },
+			        "ordenes_siga.fecha_orden": {
+			          "Target": {
+			            "Entity": "ordenes_siga.fecha_orden"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ordenes_siga"
+			            },
+			            "Object": {
+			              "Role": "ordenes_siga.fecha_orden"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ordenes_sigas_have_fecha_ordens"
+			        }
+			      ]
+			    },
+			    "ordenes_siga_has_nombre_prov": {
+			      "Binding": {
+			        "ConceptualEntity": "ORDENES_SIGA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ordenes_siga": {
+			          "Target": {
+			            "Entity": "ordenes_siga"
+			          }
+			        },
+			        "ordenes_siga.nombre_prov": {
+			          "Target": {
+			            "Entity": "ordenes_siga.nombre_prov"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ordenes_siga"
+			            },
+			            "Object": {
+			              "Role": "ordenes_siga.nombre_prov"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ordenes_sigas_have_nombre_provs"
+			        }
+			      ]
+			    },
+			    "ordenes_siga_has_nro_ruc": {
+			      "Binding": {
+			        "ConceptualEntity": "ORDENES_SIGA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ordenes_siga": {
+			          "Target": {
+			            "Entity": "ordenes_siga"
+			          }
+			        },
+			        "ordenes_siga.nro_ruc": {
+			          "Target": {
+			            "Entity": "ordenes_siga.nro_ruc"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ordenes_siga"
+			            },
+			            "Object": {
+			              "Role": "ordenes_siga.nro_ruc"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ordenes_sigas_have_nro_rucs"
+			        }
+			      ]
+			    },
+			    "ordenes_siga_has_me": {
+			      "Binding": {
+			        "ConceptualEntity": "ORDENES_SIGA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ordenes_siga": {
+			          "Target": {
+			            "Entity": "ordenes_siga"
+			          }
+			        },
+			        "ordenes_siga.me": {
+			          "Target": {
+			            "Entity": "ordenes_siga.me"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ordenes_siga"
+			            },
+			            "Object": {
+			              "Role": "ordenes_siga.me"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ordenes_sigas_have_me"
+			        }
+			      ]
+			    },
+			    "ordenes_siga_has_nro_me": {
+			      "Binding": {
+			        "ConceptualEntity": "ORDENES_SIGA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ordenes_siga": {
+			          "Target": {
+			            "Entity": "ordenes_siga"
+			          }
+			        },
+			        "ordenes_siga.nro_me": {
+			          "Target": {
+			            "Entity": "ordenes_siga.nro_me"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ordenes_siga"
+			            },
+			            "Object": {
+			              "Role": "ordenes_siga.nro_me"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ordenes_sigas_have_nro_me"
+			        }
+			      ]
+			    },
+			    "ordenes_siga_has_tipo_bien": {
+			      "Binding": {
+			        "ConceptualEntity": "ORDENES_SIGA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ordenes_siga": {
+			          "Target": {
+			            "Entity": "ordenes_siga"
+			          }
+			        },
+			        "ordenes_siga.tipo_bien": {
+			          "Target": {
+			            "Entity": "ordenes_siga.tipo_bien"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ordenes_siga"
+			            },
+			            "Object": {
+			              "Role": "ordenes_siga.tipo_bien"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ordenes_sigas_have_tipo_bien"
+			        }
+			      ]
+			    },
+			    "ordenes_siga_has_nombre_centro_costo": {
+			      "Binding": {
+			        "ConceptualEntity": "ORDENES_SIGA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ordenes_siga": {
+			          "Target": {
+			            "Entity": "ordenes_siga"
+			          }
+			        },
+			        "ordenes_siga.nombre_centro_costo": {
+			          "Target": {
+			            "Entity": "ordenes_siga.nombre_centro_costo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ordenes_siga"
+			            },
+			            "Object": {
+			              "Role": "ordenes_siga.nombre_centro_costo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ordenes_sigas_have_nombre_centro_costos"
+			        }
+			      ]
+			    },
+			    "ordenes_siga_has_cod_centro_costo": {
+			      "Binding": {
+			        "ConceptualEntity": "ORDENES_SIGA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ordenes_siga": {
+			          "Target": {
+			            "Entity": "ordenes_siga"
+			          }
+			        },
+			        "ordenes_siga.cod_centro_costo": {
+			          "Target": {
+			            "Entity": "ordenes_siga.cod_centro_costo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ordenes_siga"
+			            },
+			            "Object": {
+			              "Role": "ordenes_siga.cod_centro_costo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ordenes_sigas_have_cod_centro_costos"
+			        }
+			      ]
+			    },
+			    "ordenes_siga_has_sec_ejec": {
+			      "Binding": {
+			        "ConceptualEntity": "ORDENES_SIGA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ordenes_siga": {
+			          "Target": {
+			            "Entity": "ordenes_siga"
+			          }
+			        },
+			        "ordenes_siga.sec_ejec": {
+			          "Target": {
+			            "Entity": "ordenes_siga.sec_ejec"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ordenes_siga"
+			            },
+			            "Object": {
+			              "Role": "ordenes_siga.sec_ejec"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ordenes_sigas_have_sec_ejecs"
+			        }
+			      ]
+			    },
+			    "ordenes_siga_has_ano_eje": {
+			      "Binding": {
+			        "ConceptualEntity": "ORDENES_SIGA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ordenes_siga": {
+			          "Target": {
+			            "Entity": "ordenes_siga"
+			          }
+			        },
+			        "ordenes_siga.ano_eje": {
+			          "Target": {
+			            "Entity": "ordenes_siga.ano_eje"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ordenes_siga"
+			            },
+			            "Object": {
+			              "Role": "ordenes_siga.ano_eje"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ordenes_sigas_have_ano_ejes"
+			        }
+			      ]
+			    },
+			    "refreshtime_fecha_date_hierarchy_has_refreshtime_fecha_day": {
+			      "Binding": {
+			        "ConceptualEntity": "REFRESHTIME"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "refreshtime.fecha.date_hierarchy": {
+			          "Target": {
+			            "Entity": "refreshtime.fecha.date_hierarchy"
+			          }
+			        },
+			        "refreshtime.fecha.day": {
+			          "Target": {
+			            "Entity": "refreshtime.fecha.day"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "refreshtime.fecha.date_hierarchy"
+			            },
+			            "Object": {
+			              "Role": "refreshtime.fecha.day"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fecha_date_hierarchies_have_fecha_days1"
+			        }
+			      ]
+			    }
+			  },
+			  "Agents": {
+			    "Internal": {
+			      "Version": "1.1.0"
+			    }
+			  }
+			}
+		contentType: json
+

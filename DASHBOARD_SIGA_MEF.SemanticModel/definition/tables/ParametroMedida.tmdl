@@ -1,0 +1,48 @@
+table ParametroMedida
+	lineageTag: fcbc870d-e2f2-4df6-acf6-954842e5849b
+
+	column ParametroMedida
+		lineageTag: 17baee4f-aa9c-4fbc-89c7-e3522d2e281e
+		summarizeBy: none
+		sourceColumn: [Value1]
+		sortByColumn: 'ParametroMedida Order'
+
+		relatedColumnDetails
+			groupByColumn: 'ParametroMedida Fields'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'ParametroMedida Fields'
+		isHidden
+		lineageTag: a9f0518a-c40d-4b45-82d7-9dcb719993de
+		summarizeBy: none
+		sourceColumn: [Value2]
+		sortByColumn: 'ParametroMedida Order'
+
+		extendedProperty ParameterMetadata =
+				{
+				  "version": 3,
+				  "kind": 2
+				}
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'ParametroMedida Order'
+		isHidden
+		formatString: 0
+		lineageTag: 20c3aa3d-1542-498f-a4cd-6aec58858d90
+		summarizeBy: sum
+		sourceColumn: [Value3]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition ParametroMedida = calculated
+		mode: import
+		source =
+				{
+				    ("CANTIDAD DE ORDENES", NAMEOF('MEDIDAS'[CANT ORDENES]), 0),
+				    ("VALOR TOTAL S/.", NAMEOF('MEDIDAS'[VALOR TOTAL S/.]), 1)
+				}
+
+	annotation PBI_Id = 52d91d8a0d954582a3f6f255a3651b29
+

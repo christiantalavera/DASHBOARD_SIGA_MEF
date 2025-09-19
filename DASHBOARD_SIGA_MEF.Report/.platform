@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "DASHBOARD_SIGA_MEF"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "b1ba0eb1-df96-43af-aa16-0962d960c861"
+  }
+}

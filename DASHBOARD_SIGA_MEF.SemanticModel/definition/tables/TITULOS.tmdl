@@ -1,0 +1,33 @@
+table TITULOS
+	lineageTag: a4b048f1-604a-422b-9c8d-845a9429a0d6
+
+	measure 'TITULO 1' = "RESUMEN DE ORDENES"
+		lineageTag: e39207ca-d188-4252-8e4b-c91d11986e80
+
+	measure 'TITULO 2' = "DETALLE DE ORDENES"
+		lineageTag: 9f1ef8a7-84ed-4a16-8486-ab0e7e4ef71c
+
+	measure 'TITULO 0' = "CONTRALORÍA GENERAL"
+		lineageTag: 03e798f1-d323-45ed-b10c-78d162f9dffc
+
+	column Column1
+		dataType: string
+		lineageTag: 29c333e9-b411-4bdf-92f2-bac2d7cf712b
+		summarizeBy: none
+		sourceColumn: Column1
+
+		annotation SummarizationSetBy = Automatic
+
+	partition TITULOS = m
+		mode: import
+		source =
+				let
+				    Source = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i44FAA==", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [Column1 = _t]),
+				    #"Changed Type" = Table.TransformColumnTypes(Source,{{"Column1", type text}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

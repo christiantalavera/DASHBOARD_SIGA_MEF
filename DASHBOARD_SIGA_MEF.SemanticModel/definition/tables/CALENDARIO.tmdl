@@ -1,0 +1,184 @@
+table CALENDARIO
+	lineageTag: 6c1f6b7d-e6be-4c4f-b258-e50adc101860
+
+	column Fecha
+		formatString: General Date
+		lineageTag: 51de9fcb-82b9-4623-a86f-f6b2d14cb2c7
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Fecha]
+
+		variation Variation
+			isDefault
+			relationship: addeff63-0a18-4395-b03a-3918dc77f18e
+			defaultHierarchy: LocalDateTable_cdfdbf84-00fc-47af-bc95-3b074c3f05f2.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column Año
+		formatString: 0
+		lineageTag: 28cae1cb-595a-4a84-abb8-a6b591f34d4d
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Año]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Trimestre
+		formatString: 0
+		lineageTag: 37df5a63-ee35-4ece-a810-226895d86497
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Trimestre]
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Trimestre Prefijo'
+		lineageTag: 5ee65c5b-26a7-4d68-9ebf-35491a8d9a53
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Trimestre Prefijo]
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Mes Número'
+		formatString: 0
+		lineageTag: 6d5badf1-6cc7-45a7-bf7d-7a5c51d768db
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Mes Número]
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Mes Nombre'
+		lineageTag: 18cf78d1-1e1d-4c54-a4e1-54b92cd0451f
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Mes Nombre]
+		sortByColumn: 'Mes Número'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'DS Número'
+		formatString: 0
+		lineageTag: 991f0ec5-4b96-4d6e-8808-7c137388032e
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [DS Número]
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'DS Nombre'
+		lineageTag: b6c63ec9-abcb-4a97-bba4-cf5c06c6b8e1
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [DS Nombre]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Día
+		formatString: 0
+		lineageTag: 13b2b95d-7474-40bd-8bdb-2e09f1693042
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Día]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Semana
+		formatString: 0
+		lineageTag: 8b170d85-7dc1-4b68-be67-b818b4edd2c6
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Semana]
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Mes Nombre Corto' = SWITCH(CALENDARIO[Mes Número],1,"Ene",2,"Feb",3,"Mar",4,"Abr",5,"May",6,"Jun",7,"Jul",8,"Ago",9,"Set",10,"Oct",11,"Nov",12,"Dic")
+		lineageTag: 096eab59-76f8-4072-afb7-bec8ded4bd16
+		summarizeBy: none
+		sortByColumn: 'Mes Número'
+
+		annotation SummarizationSetBy = Automatic
+
+	partition CALENDARIO = calculated
+		mode: import
+		source = ```
+				
+				// Punto No. 1:
+				//
+				// Si necesitas cambiar el separador de lista de esta expresión de Punto y Coma (,) a Coma (,), por favor:
+				// Abra este archivo con DAX Studio (https://daxstudio.org/) y utilce el comando: Swap Delimertes y luego
+				// Copie y pegue la expresión desde el propio DAX Studio.
+				//
+				// Punto No. 2 (Si es requerido):
+				//
+				// Reemplace → "NOMBRE_DE_LA_COLUMNA_CON_LA_FECHA_MÁS_PEQUEÑA" por el nombre de la columna en tu modelo de datos
+				// De la cual deseas considerar la fecha más pequeña, ejemplo: Pedidos[Fecha de Envio]
+				// Lo propio con → "NOMBRE_DE_LA_COLUMNA_CON_LA_FECHA_MÁS_GRANDE"
+				//
+				// * Realice los cambios en nombres de campos que correspondan
+				VAR ListaDeFechas =
+				    CALENDARAUTO ()
+				/*
+				    CALENDAR(
+				        DATE( 
+				            YEAR ( MIN( "NOMBRE_DE_LA_COLUMNA_CON_LA_FECHA_MÁS_PEQUEÑA" ) ) ,
+				            1 ,
+				            1
+				        ) ,
+				        DATE(
+				            YEAR( MAX( "NOMBRE_DE_LA_COLUMNA_CON_LA_FECHA_MÁS_GRANDE" ) ) ,
+				            12 ,
+				            31
+				        )
+				    )
+				*/
+				VAR ListsDeFechasNuevoNombre = 
+				    SELECTCOLUMNS(
+				        ListaDeFechas , 
+				        "Fecha" ,
+				        [Date]
+				    )
+				RETURN
+				    GENERATE (
+				        ListsDeFechasNuevoNombre,
+				        VAR Fecha =
+				            [Fecha]
+				        VAR An =
+				            YEAR ( Fecha )
+				        VAR Trimestre =
+				            -- Si la columna Trimestre te presenta error, por favor utiliza la siguiente función: INT ( FORMAT ( Fecha , "q" ) )
+				            QUARTER ( Fecha )
+				        VAR TrimestrePrefijo =
+				             -- Si la columna Trimestre Prefijo te presenta error, por favor utiliza la siguiente función: "Trimestre " & FORMAT ( Fecha , "q" ) 
+				            "Trimestre " & QUARTER ( Fecha ) 
+				        VAR MesNumero =
+				            MONTH ( Fecha )
+				        VAR MesNombre =
+				            FORMAT ( Fecha, "mmmm" )
+				        VAR DSNumero =
+				            WEEKDAY ( Fecha, 2 )
+				        VAR DSNombre =
+				            FORMAT ( Fecha, "dddd" )
+				        VAR Dia =
+				            DAY( Fecha )
+				        VAR Semana =
+				            WEEKNUM( Fecha )
+				        RETURN
+				            ROW (
+				                "Año", An,
+				                "Trimestre", Trimestre ,
+				                "Trimestre Prefijo", TrimestrePrefijo ,
+				                "Mes Número", MesNumero ,
+				                "Mes Nombre", MesNombre ,
+				                "DS Número", DSNumero ,
+				                "DS Nombre", DSNombre ,
+				                "Día", Dia ,
+				                "Semana" , Semana 
+				            )
+				    )
+				```
+
+	annotation PBI_Id = a1552349a2194abd9549c8340cd8372e
+

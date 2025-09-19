@@ -1,0 +1,14 @@
+relationship addeff63-0a18-4395-b03a-3918dc77f18e
+	joinOnDateBehavior: datePartOnly
+	fromColumn: CALENDARIO.Fecha
+	toColumn: LocalDateTable_cdfdbf84-00fc-47af-bc95-3b074c3f05f2.Date
+
+relationship 597c3afc-d8bd-bf4e-8ef8-be6761fbb564
+	fromColumn: ORDENES_SIGA.FECHA_ORDEN
+	toColumn: CALENDARIO.Fecha
+
+relationship 51f4ec4f-2b1d-4d67-8d3b-b9ccd771e144
+	joinOnDateBehavior: datePartOnly
+	fromColumn: REFRESHTIME.Fecha
+	toColumn: LocalDateTable_0ccc85f8-7982-4b81-841b-d9dcfbff61d5.Date
+

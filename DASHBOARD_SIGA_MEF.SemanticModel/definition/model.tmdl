@@ -1,0 +1,28 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: es-PE
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_QueryOrder = ["ORDENES_SIGA","MEDIDAS","TITULOS","REFRESHTIME"]
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBIDesktopVersion = 2.146.1454.0 (25.08)+901d6c338d1dea81ac3e53073ffb10469f0f37b8
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table ORDENES_SIGA
+ref table DateTableTemplate_b649a307-f48e-495b-aba7-12a848be00e3
+ref table MEDIDAS
+ref table TITULOS
+ref table CALENDARIO
+ref table LocalDateTable_cdfdbf84-00fc-47af-bc95-3b074c3f05f2
+ref table ParametroMedida
+ref table REFRESHTIME
+ref table LocalDateTable_0ccc85f8-7982-4b81-841b-d9dcfbff61d5
+
+ref cultureInfo en-US
+

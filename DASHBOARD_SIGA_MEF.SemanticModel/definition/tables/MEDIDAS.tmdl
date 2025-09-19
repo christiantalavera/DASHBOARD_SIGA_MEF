@@ -1,0 +1,92 @@
+table MEDIDAS
+	lineageTag: 7db8b96a-c237-4e2c-a764-c424072feec2
+
+	measure 'CANT ORDENES' = CALCULATE(DISTINCTCOUNT(ORDENES_SIGA[NUMERO ORDEN]))
+		formatString: #,0
+		lineageTag: 29b03eff-32e3-45cd-8dc0-697d42e26941
+
+	measure 'CANT OS' = CALCULATE([CANT ORDENES],ORDENES_SIGA[TIPO_BIEN]="S")
+		formatString: 0
+		lineageTag: 4284ee02-0435-4e6c-bf0a-22aacafe0c43
+
+	measure 'CANT  OC' = CALCULATE([CANT ORDENES],ORDENES_SIGA[TIPO_BIEN]="B")
+		formatString: 0
+		lineageTag: b345d809-e929-4e81-bb79-eb9f3b6c32e6
+
+	measure 'VALOR TOTAL S/.' = CALCULATE(SUM(ORDENES_SIGA[PREC_TOT_SOLES]))
+		formatString: #,0.00
+		lineageTag: dc2f9303-d6d6-4d93-a484-bdb6d74da9cf
+
+	measure 'VALOR TOTAL OS' = CALCULATE([VALOR TOTAL S/.],ORDENES_SIGA[TIPO_BIEN]="S")
+		lineageTag: d452cc7c-1f5f-4dce-8f1c-8a19a6223463
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'VALOR TOTAL OC' = CALCULATE([VALOR TOTAL S/.],ORDENES_SIGA[TIPO_BIEN]="B")
+		lineageTag: ef8ebb30-5f9e-40bd-b507-a757b161e3ef
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'SELECTED INDICADOR' = SELECTEDVALUE(ParametroMedida[ParametroMedida Order])
+		formatString: 0
+		lineageTag: b8e6c9b4-1e67-40eb-982e-30babcfcfb32
+
+	measure 'TITULO DINAMICO 1' = ```
+			
+			 VAR SEL = [SELECTED INDICADOR]
+			 RETURN IF(SEL=0,"CANTIDAD DE ORDENES POR UNIDAD ORGÁNICA","VALOR TOTAL EN S/. DE ORDENES POR UNIDAD ORGÁNICA")
+			```
+		lineageTag: 86c61e16-aca1-48cb-94b6-091ef27d4398
+
+	measure 'TITULO DINAMICO 2' = ```
+			
+			 VAR SEL = [SELECTED INDICADOR]
+			 RETURN IF(SEL=0,"CANTIDAD DE ORDENES POR ESTADO DE LA ORDEN","VALOR TOTAL EN S/. POR ESTADO DE LA ORDEN")
+			```
+		lineageTag: dabb76f8-9223-4ca3-b552-696aa464488c
+
+	measure 'TITULO DINAMICO 3' = ```
+			
+			 VAR SEL = [SELECTED INDICADOR]
+			 RETURN IF(SEL=0,"CANTIDAD DE ORDENES POR TIPO DE PROCESO","VALOR TOTAL EN S/. POR TIPO DE PROCESO")
+			```
+		lineageTag: 4a14c8e6-cff8-4492-b92e-90c889cd9efd
+
+	measure 'FUENTE DE DATOS REFRESH' = "FUENTE DE DATOS : SISIGAMEF AL "&FORMAT(MIN(REFRESHTIME[Fecha])- TIME(5,0,0),"dd/mm/yyyy hh:nn:ss AMPM")
+		lineageTag: 98182d78-a020-4c26-9cdb-1aef6406609c
+
+	measure 'TITULO DINAMICO 4' = ```
+			
+			 VAR SEL = [SELECTED INDICADOR]
+			 RETURN IF(SEL=0,"CANTIDAD DE ORDENES POR PROVEEDOR","VALOR TOTAL EN S/. POR PROVEEDOR")
+			```
+		lineageTag: 4f19bba6-1f9a-482e-b315-f5c023870cd6
+
+	measure 'TITULO DINAMICO 5' = ```
+			
+			 VAR SEL = [SELECTED INDICADOR]
+			 RETURN IF(SEL=0,"CANTIDAD DE ORDENES POR ITEM","VALOR TOTAL EN S/. POR ITEM")
+			```
+		lineageTag: 8d0bd2de-f8f9-418e-9a59-2e24dc1b5d68
+
+	column Column1
+		dataType: string
+		lineageTag: f310cc7f-e3cd-4ef5-b926-81df4920089e
+		summarizeBy: none
+		sourceColumn: Column1
+
+		annotation SummarizationSetBy = Automatic
+
+	partition MEDIDAS = m
+		mode: import
+		source =
+				let
+				    Source = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i44FAA==", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [Column1 = _t]),
+				    #"Changed Type" = Table.TransformColumnTypes(Source,{{"Column1", type text}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,418 @@
+table ORDENES_SIGA
+	lineageTag: 04f314ed-b62d-4516-8b2a-d6d153d05388
+
+	column ANO_EJE
+		dataType: string
+		lineageTag: 806ac44d-2f4e-4ffb-a759-80dbda149efa
+		summarizeBy: none
+		sourceColumn: ANO_EJE
+
+		annotation SummarizationSetBy = Automatic
+
+	column SEC_EJEC
+		dataType: string
+		lineageTag: fa1c7964-8653-48d7-8881-1820ed5519d0
+		summarizeBy: none
+		sourceColumn: SEC_EJEC
+
+		annotation SummarizationSetBy = Automatic
+
+	column COD_CENTRO_COSTO
+		dataType: string
+		lineageTag: e2bee766-6860-4969-a869-c9e7534e1d1e
+		summarizeBy: none
+		sourceColumn: COD_CENTRO_COSTO
+
+		annotation SummarizationSetBy = Automatic
+
+	column NOMBRE_CENTRO_COSTO
+		dataType: string
+		lineageTag: 3dd92d82-ca8b-4e86-95e7-39ae61e98186
+		summarizeBy: none
+		sourceColumn: NOMBRE_CENTRO_COSTO
+
+		annotation SummarizationSetBy = Automatic
+
+	column TIPO_BIEN
+		dataType: string
+		lineageTag: b610a9b3-f371-4de4-ac1e-893787cfb22b
+		summarizeBy: none
+		sourceColumn: TIPO_BIEN
+
+		annotation SummarizationSetBy = Automatic
+
+	column NRO_MES
+		dataType: string
+		lineageTag: 004a2740-5f5b-4c08-aa6d-53281e6089dd
+		summarizeBy: none
+		sourceColumn: NRO_MES
+
+		annotation SummarizationSetBy = Automatic
+
+	column MES
+		dataType: string
+		lineageTag: dad2cac7-5d1c-4dce-9adf-88398706eca4
+		summarizeBy: none
+		sourceColumn: MES
+
+		annotation SummarizationSetBy = Automatic
+
+	column NRO_RUC
+		dataType: string
+		lineageTag: 1d7d91b0-9c42-410e-8d71-7613f3dfe61e
+		summarizeBy: none
+		sourceColumn: NRO_RUC
+
+		annotation SummarizationSetBy = Automatic
+
+	column NOMBRE_PROV
+		dataType: string
+		lineageTag: c8e95302-a036-4c20-94c3-338264976749
+		summarizeBy: none
+		sourceColumn: NOMBRE_PROV
+
+		annotation SummarizationSetBy = Automatic
+
+	column FECHA_ORDEN
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: d5c5cc24-173b-4d27-81b8-4fec20a271c9
+		summarizeBy: none
+		sourceColumn: FECHA_ORDEN
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column MONEDA
+		dataType: string
+		lineageTag: 3b8da7cf-b451-48eb-8d95-854d236d7fa5
+		summarizeBy: none
+		sourceColumn: MONEDA
+
+		annotation SummarizationSetBy = Automatic
+
+	column CANT_ITEM
+		dataType: double
+		lineageTag: 5cf94160-abb9-4fcd-8a73-91962218d006
+		summarizeBy: sum
+		sourceColumn: CANT_ITEM
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column PREC_UNIT_MONEDA
+		dataType: double
+		lineageTag: e16ca78f-d33c-403b-b024-9a2ce9826b52
+		summarizeBy: sum
+		sourceColumn: PREC_UNIT_MONEDA
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column PREC_TOT_MONEDA
+		dataType: double
+		lineageTag: 3025ba91-bf93-4ff8-9c6f-3dc7b6cfd2aa
+		summarizeBy: sum
+		sourceColumn: PREC_TOT_MONEDA
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column PREC_TOT_SOLES
+		dataType: double
+		lineageTag: 7f1253fc-27c9-4572-89d1-af37f54af88d
+		summarizeBy: sum
+		sourceColumn: PREC_TOT_SOLES
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column CANT_DEPEND
+		dataType: double
+		lineageTag: b3767a04-7696-4f51-8b26-cb57e464c2ad
+		summarizeBy: sum
+		sourceColumn: CANT_DEPEND
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column VALOR_DEPEND
+		dataType: double
+		lineageTag: 6ddd2a19-bcd4-463c-93c1-ed0a9a29da3b
+		summarizeBy: sum
+		sourceColumn: VALOR_DEPEND
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column VALOR_SOLES_CON_REBAJA
+		dataType: double
+		lineageTag: a15dd4be-088c-4813-9626-20c1db8d9ba6
+		summarizeBy: sum
+		sourceColumn: VALOR_SOLES_CON_REBAJA
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column VALOR_IMPTO_SOLES
+		dataType: double
+		lineageTag: e79850e7-3e62-462f-ba64-5d2b03489d56
+		summarizeBy: sum
+		sourceColumn: VALOR_IMPTO_SOLES
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column TIPO_CAMBIO
+		dataType: double
+		lineageTag: fd423bee-f0aa-4d85-953f-e7dd8fde1089
+		summarizeBy: sum
+		sourceColumn: TIPO_CAMBIO
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column ESTADO_ORDEN
+		dataType: string
+		lineageTag: 8fae7552-8294-407c-a7a5-34885d511f4b
+		summarizeBy: none
+		sourceColumn: ESTADO_ORDEN
+
+		annotation SummarizationSetBy = Automatic
+
+	column ESTADO_SIAF
+		dataType: string
+		lineageTag: e3815cc8-6cdf-4119-ada1-f1625c4b3173
+		summarizeBy: none
+		sourceColumn: ESTADO_SIAF
+
+		annotation SummarizationSetBy = Automatic
+
+	column TIPO_PROCESO
+		dataType: string
+		lineageTag: 074d6ec5-6e6d-4da5-b863-c6f9c92d92b7
+		summarizeBy: none
+		sourceColumn: TIPO_PROCESO
+
+		annotation SummarizationSetBy = Automatic
+
+	column TIPO_PROCESO_NOMBRE
+		dataType: string
+		lineageTag: 15ca4c77-f42e-4980-8abb-f5fefb40290e
+		summarizeBy: none
+		sourceColumn: TIPO_PROCESO_NOMBRE
+
+		annotation SummarizationSetBy = Automatic
+
+	column GLOSA_ORDEN
+		dataType: string
+		lineageTag: a33ada4c-e899-4603-8d7f-09295f46423c
+		summarizeBy: none
+		sourceColumn: GLOSA_ORDEN
+
+		annotation SummarizationSetBy = Automatic
+
+	column CODIGO_ITEM
+		dataType: string
+		lineageTag: 54372a19-69ab-4797-a24b-dc23bca880fe
+		summarizeBy: none
+		sourceColumn: CODIGO_ITEM
+
+		annotation SummarizationSetBy = Automatic
+
+	column NOMBRE_ITEM
+		dataType: string
+		lineageTag: a820c7a6-c180-4219-8160-2b3d7b77a705
+		summarizeBy: none
+		sourceColumn: NOMBRE_ITEM
+
+		annotation SummarizationSetBy = Automatic
+
+	column UNIDAD_MEDIDA
+		dataType: string
+		lineageTag: 6901b4b6-6cd7-4434-a1b7-448c01303479
+		summarizeBy: none
+		sourceColumn: UNIDAD_MEDIDA
+
+		annotation SummarizationSetBy = Automatic
+
+	column NRO_CCMN
+		dataType: string
+		lineageTag: 663480de-9b91-4bfc-923f-fbe25d53838d
+		summarizeBy: none
+		sourceColumn: NRO_CCMN
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+	column FUENTE_FINANCIAMIENTO
+		dataType: string
+		lineageTag: dc0ad4fd-5cc7-48de-847c-f0d8c3c93054
+		summarizeBy: none
+		sourceColumn: FUENTE_FINANCIAMIENTO
+
+		annotation SummarizationSetBy = Automatic
+
+	column META
+		dataType: int64
+		formatString: 0
+		lineageTag: c37065c1-67c5-4505-a98f-7bb105daf069
+		summarizeBy: sum
+		sourceColumn: META
+
+		annotation SummarizationSetBy = Automatic
+
+	column ID_CLASIFICADOR
+		dataType: string
+		lineageTag: 449fd02c-6d71-461a-a034-fff76afdf093
+		summarizeBy: none
+		sourceColumn: ID_CLASIFICADOR
+
+		annotation SummarizationSetBy = Automatic
+
+	column CLASIFICADOR
+		dataType: string
+		lineageTag: 860639e2-2455-4ea3-9e8c-10608d0bb765
+		summarizeBy: none
+		sourceColumn: CLASIFICADOR
+
+		annotation SummarizationSetBy = Automatic
+
+	column CERTIFICADO_SIGA
+		dataType: int64
+		formatString: 0
+		lineageTag: d4e863c1-9f7c-43cf-8ac2-d3a63a2c74a9
+		summarizeBy: sum
+		sourceColumn: CERTIFICADO_SIGA
+
+		annotation SummarizationSetBy = Automatic
+
+	column NRO_CCP
+		dataType: string
+		lineageTag: d900a4cb-9ab0-4e0a-b3cd-1372a40426a6
+		summarizeBy: none
+		sourceColumn: NRO_CCP
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+	column ESTADO_CCP
+		dataType: string
+		lineageTag: 829530ae-e76d-4f1e-8c77-a0428d149ee8
+		summarizeBy: none
+		sourceColumn: ESTADO_CCP
+
+		annotation SummarizationSetBy = Automatic
+
+	column RECEPCION
+		dataType: string
+		lineageTag: 86770cf8-011a-4142-9d53-fb22a4ea76b7
+		summarizeBy: none
+		sourceColumn: RECEPCION
+
+		annotation SummarizationSetBy = Automatic
+
+	column PLAZO_ENTREGA_DIAS
+		dataType: int64
+		formatString: 0
+		lineageTag: 05ebae63-c595-4944-b621-d32f8bc60b5f
+		summarizeBy: sum
+		sourceColumn: PLAZO_ENTREGA_DIAS
+
+		annotation SummarizationSetBy = Automatic
+
+	column CODIGO_USUARIO
+		dataType: string
+		lineageTag: 99b57ee4-ef63-4bf8-a8f0-5f046c3bc74e
+		summarizeBy: none
+		sourceColumn: CODIGO_USUARIO
+
+		annotation SummarizationSetBy = Automatic
+
+	column NOMBRE_ESPECIALISTA
+		dataType: string
+		lineageTag: 30612bfd-e3c0-43f8-8259-8ad4ac350214
+		summarizeBy: none
+		sourceColumn: NOMBRE_ESPECIALISTA
+
+		annotation SummarizationSetBy = Automatic
+
+	column NRO_ORDEN
+		dataType: string
+		lineageTag: 9cfbd516-9d2a-435a-8cf3-a9ea4d34cdf6
+		summarizeBy: none
+		sourceColumn: NRO_ORDEN
+
+		annotation SummarizationSetBy = Automatic
+
+	column EXPEDIENTE_SIAF
+		dataType: string
+		lineageTag: c9421555-91e8-4cae-83ec-ce46d1f463b7
+		summarizeBy: none
+		sourceColumn: EXPEDIENTE_SIAF
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'UNIDAD ORGANICA DESC' = ORDENES_SIGA[COD_CENTRO_COSTO]&"-"&ORDENES_SIGA[NOMBRE_CENTRO_COSTO]
+		lineageTag: 7117e3c2-20e9-45f9-ae74-82f0e05d21ce
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'TIPO BIEN DESC' = IF(ORDENES_SIGA[TIPO_BIEN]="S","SERVICIOS","BIENES")
+		lineageTag: 91441f7f-9726-44a2-90d7-2679c32a5802
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'PROVEEDOR NOMBRE' = ORDENES_SIGA[NRO_RUC]&"-"&ORDENES_SIGA[NOMBRE_PROV]
+		lineageTag: a5d44902-c438-46c7-96df-122ffd42d234
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'ITEM DESC' = ORDENES_SIGA[CODIGO_ITEM]&"-"&ORDENES_SIGA[NOMBRE_ITEM]
+		lineageTag: 900d944f-99ce-4961-be98-897a92f34c13
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'NUMERO ORDEN' = ORDENES_SIGA[TIPO_BIEN]&ORDENES_SIGA[NRO_ORDEN]
+		lineageTag: aa32f34e-a9c1-419f-89e9-41559f7d0fce
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition ORDENES_SIGA = m
+		mode: import
+		source =
+				let
+				    Source = Oracle.Database("cgrsun", [Query="SELECT sig_orden_adquisicion.ANO_EJE#(lf)#(tab),sig_orden_adquisicion.SEC_EJEC#(lf)#(tab),sig_depen_meta_cuadro.centro_costo AS COD_CENTRO_COSTO#(lf)#(tab),sig_centro_costo.nombre_depend AS NOMBRE_CENTRO_COSTO#(lf)#(tab),SIG_ORDEN_ITEM.TIPO_BIEN#(lf)#(tab),sig_orden_adquisicion.MES_CALEND as nro_mes#(lf)#(tab),(#(lf)#(tab)#(tab)CASE sig_orden_adquisicion.MES_CALEND#(lf)#(tab)#(tab)#(tab)WHEN '01'#(lf)#(tab)#(tab)#(tab)#(tab)THEN 'Enero'#(lf)#(tab)#(tab)#(tab)WHEN '02'#(lf)#(tab)#(tab)#(tab)#(tab)THEN 'Febrero'#(lf)#(tab)#(tab)#(tab)WHEN '03'#(lf)#(tab)#(tab)#(tab)#(tab)THEN 'Marzo'#(lf)#(tab)#(tab)#(tab)WHEN '04'#(lf)#(tab)#(tab)#(tab)#(tab)THEN 'Abril'#(lf)#(tab)#(tab)#(tab)WHEN '05'#(lf)#(tab)#(tab)#(tab)#(tab)THEN 'Mayo'#(lf)#(tab)#(tab)#(tab)WHEN '06'#(lf)#(tab)#(tab)#(tab)#(tab)THEN 'Junio'#(lf)#(tab)#(tab)#(tab)WHEN '07'#(lf)#(tab)#(tab)#(tab)#(tab)THEN 'Julio'#(lf)#(tab)#(tab)#(tab)WHEN '08'#(lf)#(tab)#(tab)#(tab)#(tab)THEN 'Agosto'#(lf)#(tab)#(tab)#(tab)WHEN '09'#(lf)#(tab)#(tab)#(tab)#(tab)THEN 'Setiembre'#(lf)#(tab)#(tab)#(tab)WHEN '10'#(lf)#(tab)#(tab)#(tab)#(tab)THEN 'Octubre'#(lf)#(tab)#(tab)#(tab)WHEN '11'#(lf)#(tab)#(tab)#(tab)#(tab)THEN 'Noviembre'#(lf)#(tab)#(tab)#(tab)WHEN '12'#(lf)#(tab)#(tab)#(tab)#(tab)THEN 'Diciembre'#(lf)#(tab)#(tab)#(tab)ELSE sig_orden_adquisicion.MES_CALEND#(lf)#(tab)#(tab)#(tab)END#(lf)#(tab)#(tab)) AS MES#(lf)#(tab),sig_contratistas.NRO_RUC AS NRO_RUC#(lf)#(tab),sig_contratistas.nombre_prov#(lf)#(tab),sig_orden_adquisicion.nro_orden#(lf)#(tab),sig_orden_adquisicion.EXP_SIAF#(lf)#(tab),TO_CHAR(SIG_ORDEN_ADQUISICION.FECHA_ORDEN,'DD/MM/YYYY') FECHA_ORDEN#(lf)#(tab),sig_orden_adquisicion.moneda#(lf)#(tab),sig_orden_item.cant_item#(lf)#(tab),sig_orden_item.prec_unit_moneda#(lf)#(tab),sig_orden_item.prec_tot_moneda#(lf)#(tab),sig_orden_item.prec_tot_soles#(lf)#(tab),sum(SIG_DEPEN_META_CUADRO.CANT_DEPEND) AS cant_depend#(lf)#(tab),sum(SIG_DEPEN_META_CUADRO.VALOR_DEPEND) AS valor_depend#(lf)#(tab),sum(SIG_DEPEN_META_CUADRO.MNTO_SOLES) AS valor_soles_CON_REBAJA#(lf)#(tab),sum(SIG_DEPEN_META_CUADRO.MNTO_IMPTO_SOL) AS valor_impto_soles#(lf)#(tab),sig_orden_adquisicion.tipo_cambio,#(lf)#(tab)CASE sig_orden_adquisicion.ESTADO#(lf)#(tab)#(tab)WHEN '0'#(lf)#(tab)#(tab)#(tab)THEN 'Pendiente'#(lf)#(tab)#(tab)WHEN '1'#(lf)#(tab)#(tab)#(tab)THEN 'Comprometido'#(lf)#(tab)#(tab)WHEN '2'#(lf)#(tab)#(tab)#(tab)THEN 'Rebajado'#(lf)#(tab)#(tab)WHEN '3'#(lf)#(tab)#(tab)#(tab)THEN 'Ampliado'#(lf)#(tab)#(tab)WHEN '4'#(lf)#(tab)#(tab)#(tab)THEN 'Anulado'#(lf)#(tab)#(tab)WHEN '5'#(lf)#(tab)#(tab)#(tab)THEN 'Anulado x Error'#(lf)#(tab)#(tab)END AS ESTADO_ORDEN#(lf)#(tab),CASE sig_orden_adquisicion.ESTADO_SIAF#(lf)#(tab)#(tab)WHEN '0'#(lf)#(tab)#(tab)#(tab)THEN 'Pendiente'#(lf)#(tab)#(tab)WHEN '1'#(lf)#(tab)#(tab)#(tab)THEN 'En proceso'#(lf)#(tab)#(tab)WHEN '2'#(lf)#(tab)#(tab)#(tab)THEN 'Aprobado'#(lf)#(tab)#(tab)WHEN '3'#(lf)#(tab)#(tab)#(tab)THEN 'Rechazado'#(lf)#(tab)#(tab)END AS ESTADO_SIAF#(lf)#(tab),sig_orden_adquisicion.TIPO_PROCESO#(lf)#(tab),CASE sig_orden_adquisicion.TIPO_PROCESO#(lf)#(tab)#(tab)WHEN '01'#(lf)#(tab)#(tab)#(tab)THEN 'LICITACION PUBLICA'#(lf)#(tab)#(tab)WHEN '04'#(lf)#(tab)#(tab)#(tab)THEN 'CONCURSO PUBLICO'#(lf)#(tab)#(tab)WHEN '07'#(lf)#(tab)#(tab)#(tab)THEN 'ADJUDICACION DIRECTA PUBLICA'#(lf)#(tab)#(tab)WHEN '08'#(lf)#(tab)#(tab)#(tab)THEN 'ADJUDICACION DIRECTA SELECTIVA'#(lf)#(tab)#(tab)WHEN '09'#(lf)#(tab)#(tab)#(tab)THEN 'ADJUDICACION DE MENOR CUANTIA'#(lf)#(tab)#(tab)WHEN '14'#(lf)#(tab)#(tab)#(tab)THEN 'ADJUDICACION SIN PROCEDIMIENTO'#(lf)#(tab)#(tab)WHEN '26'#(lf)#(tab)#(tab)#(tab)THEN 'CONTRATACION POR CATALOGO ELECTRONICO'#(lf)#(tab)#(tab)WHEN '27'#(lf)#(tab)#(tab)#(tab)THEN 'ADJUDICACION SIMPLIFICADA'#(lf)#(tab)#(tab)WHEN '28'#(lf)#(tab)#(tab)#(tab)THEN 'SELECCION DE CONSULTORES INDIVIDUALES'#(lf)#(tab)#(tab)WHEN '30'#(lf)#(tab)#(tab)#(tab)THEN 'CONTRATACION DIRECTA'#(lf)#(tab)#(tab)WHEN '31'#(lf)#(tab)#(tab)#(tab)THEN 'SUBASTA INVERSA ELECTRONICA'#(lf)#(tab)#(tab)WHEN '100'#(lf)#(tab)#(tab)#(tab)THEN 'CONCURSO PÚBLICO CON DIÁLOGO COMPETITIVO'#(lf)#(tab)#(tab)WHEN '101'#(lf)#(tab)#(tab)#(tab)THEN 'LICITACIÓN PÚBLICA CON DIÁLOGO COMPETITIVO'#(lf)#(tab)#(tab)WHEN '102'#(lf)#(tab)#(tab)#(tab)THEN 'LICITACIÓN PÚBLICA CON NEGOCIACIÓN'#(lf)#(tab)#(tab)WHEN '103'#(lf)#(tab)#(tab)#(tab)THEN 'ASOCIACIÓN PARA LA INNOVACIÓN'#(lf)#(tab)#(tab)WHEN '104'#(lf)#(tab)#(tab)#(tab)THEN 'COMPRA PÚBLICA PRECOMERCIAL'#(lf)#(tab)#(tab)WHEN '105'#(lf)#(tab)#(tab)#(tab)THEN 'LICITACIÓN PÚBLICA CON MDA'#(tab)#(tab)#(tab)#(lf)#(tab)#(tab)WHEN '106'#(lf)#(tab)#(tab)#(tab)THEN 'CONTRATO MENOR'#(lf)#(tab)#(tab)END AS TIPO_PROCESO_NOMBRE#(lf)#(tab),sig_orden_adquisicion.CONCEPTO AS GLOSA_ORDEN#(lf)#(tab),(sig_orden_item.GRUPO_BIEN || sig_orden_item.CLASE_BIEN || sig_orden_item.FAMILIA_BIEN || sig_orden_item.ITEM_BIEN) AS CODIGO_ITEM #(lf)#(tab),catalogo_bien_serv.nombre_item#(lf)#(tab),unidad_medida.abreviatura AS UNIDAD_MEDIDA#(lf)#(tab),sig_cuadro_adquisicion.NRO_CONS_PAAC AS NRO_CCMN#(lf)#(tab),SIG_ORDEN_ITEM_PPTO.FUENTE_FINANC AS FUENTE_FINANCIAMIENTO#(lf)#(tab),SIG_ORDEN_ITEM_PPTO.SEC_FUNC AS META#(lf)#(tab),SIG_ORDEN_ITEM_PPTO.ID_CLASIFICADOR#(tab)#(lf)#(tab),SIG_ORDEN_ITEM_PPTO.CLASIFICADOR#(lf)#(tab),SIG_CERTIFICACION.COD_CERTIFICA AS CERTIFICADO_SIGA#(lf)#(tab),SIG_CERTIFICACION.NRO_CERTIFICA_SIAF AS NRO_CCP#(lf)#(tab),CASE SIG_CERTIFICACION.ESTADO_CERTIFICA_SIAF#(lf)#(tab)#(tab)WHEN '1'#(lf)#(tab)#(tab)#(tab)THEN 'Pendiente'#(lf)#(tab)#(tab)WHEN '2'#(lf)#(tab)#(tab)#(tab)THEN 'En proceso'#(lf)#(tab)#(tab)WHEN '3'#(lf)#(tab)#(tab)#(tab)THEN 'Aprobado'#(lf)#(tab)#(tab)WHEN '4'#(lf)#(tab)#(tab)#(tab)THEN 'Rechazado'#(lf)#(tab)#(tab)END AS ESTADO_CCP#(lf)#(tab),SIG_ORDEN_ADQUISICION.FLAG_RECEPCION AS RECEPCION#(lf)#(tab)--,TO_CHAR(SIG_ORDEN_ADQUISICION.FECHA_RECEPCION,'DD/MM/YYYY') FECHA_NOTIFICACION #(lf)#(tab)--,SIG_ORDEN_ADQUISICION.FECHA_RECEPCION + COALESCE(SIG_ORDEN_ITEM.PLAZO_ENTREGA, 1) AS FECHA_FIN#(lf)#(tab),SIG_ORDEN_ITEM.PLAZO_ENTREGA AS PLAZO_ENTREGA_DIAS#(lf)#(tab),SIG_ORDEN_ADQUISICION.CUSER_ID AS CODIGO_USUARIO#(lf)#(tab),USERS.CUSERLNAME AS NOMBRE_ESPECIALISTA#(lf)FROM sigamef.sig_orden_item#(lf)LEFT OUTER JOIN sigamef.sig_catalogo_presentacion ON sig_orden_item.codigo = sig_catalogo_presentacion.codigo#(lf)#(tab),sigamef.sig_orden_adquisicion#(lf)#(tab),sigamef.sig_contratistas#(lf)#(tab),sigamef.catalogo_bien_serv#(lf)#(tab),sigamef.unidad_medida#(lf)#(tab),sigamef.sig_detalle_bserv_cuadro#(lf)#(tab),sigamef.sig_depen_meta_cuadro#(lf)#(tab),sigamef.SIG_DETALLE_METAS_CUADRO#(lf)#(tab),sigamef.sig_centro_costo#(lf)#(tab),sigamef.sig_cuadro_adquisicion#(lf)#(tab),sigamef.SIG_ORDEN_ITEM_PPTO#(lf)#(tab),sigamef.SIG_CERTIFICACION#(lf)#(tab),sigamef.USERS#(lf)WHERE (sig_orden_item.ano_eje = sig_orden_adquisicion.ano_eje)#(lf)#(tab)AND (sig_orden_item.sec_ejec = sig_orden_adquisicion.sec_ejec)#(lf)#(tab)AND (sig_orden_item.tipo_bien = sig_orden_adquisicion.tipo_bien)#(lf)#(tab)AND (sig_orden_item.nro_orden = sig_orden_adquisicion.nro_orden)#(lf)#(tab)AND (sig_orden_item.tipo_ppto = sig_orden_adquisicion.tipo_ppto)#(lf)#(tab)AND (sig_contratistas.proveedor = sig_orden_adquisicion.proveedor)#(lf)#(tab)AND (sig_orden_adquisicion.ano_eje = sig_cuadro_adquisicion.ano_eje)#(lf)#(tab)AND (sig_orden_adquisicion.sec_ejec = sig_cuadro_adquisicion.sec_ejec)#(lf)#(tab)AND (sig_orden_adquisicion.tipo_bien = sig_cuadro_adquisicion.tipo_bien)#(lf)#(tab)AND (sig_orden_adquisicion.sec_cuadro = sig_cuadro_adquisicion.sec_cuadro)#(lf)#(tab)AND (sig_cuadro_adquisicion.ano_eje = sig_detalle_bserv_cuadro.ano_eje)#(lf)#(tab)AND (sig_cuadro_adquisicion.sec_ejec = sig_detalle_bserv_cuadro.sec_ejec)#(lf)#(tab)AND (sig_cuadro_adquisicion.tipo_bien = sig_detalle_bserv_cuadro.tipo_bien)#(lf)#(tab)AND (sig_cuadro_adquisicion.sec_cuadro = sig_detalle_bserv_cuadro.sec_cuadro)#(lf)#(tab)AND (sig_detalle_bserv_cuadro.ano_eje = SIG_DETALLE_METAS_CUADRO.ANO_EJE)#(lf)#(tab)AND (sig_detalle_bserv_cuadro.SEC_EJEC = SIG_DETALLE_METAS_CUADRO.SEC_EJEC)#(lf)#(tab)AND (sig_detalle_bserv_cuadro.TIPO_BIEN = SIG_DETALLE_METAS_CUADRO.TIPO_BIEN)#(lf)#(tab)AND (sig_detalle_bserv_cuadro.sec_cuadro = SIG_DETALLE_METAS_CUADRO.sec_cuadro)#(lf)#(tab)AND (sig_detalle_bserv_cuadro.SECUENCIA = SIG_DETALLE_METAS_CUADRO.SECUENCIA)#(lf)#(tab)AND (SIG_DETALLE_METAS_CUADRO.ANO_EJE = sig_depen_meta_cuadro.ANO_EJE)#(lf)#(tab)AND (SIG_DETALLE_METAS_CUADRO.sec_ejec = sig_depen_meta_cuadro.SEC_EJEC)#(lf)#(tab)AND (SIG_DETALLE_METAS_CUADRO.TIPO_BIEN = sig_depen_meta_cuadro.TIPO_BIEN)#(lf)#(tab)AND (SIG_DETALLE_METAS_CUADRO.SEC_CUADRO = sig_depen_meta_cuadro.SEC_CUADRO)#(lf)#(tab)AND (SIG_DETALLE_METAS_CUADRO.SECUENCIA = sig_depen_meta_cuadro.SECUENCIA)#(lf)#(tab)AND (SIG_DETALLE_METAS_CUADRO.SEC_META = sig_depen_meta_cuadro.SEC_META)#(lf)#(tab)AND SIG_DETALLE_METAS_CUADRO.ANO_EJE >= 2023#(lf)#(tab)AND (sig_orden_item.unidad_medida = unidad_medida.unidad_medida)#(lf)#(tab)AND (sig_orden_item.ano_eje = sig_detalle_bserv_cuadro.ano_eje)#(lf)#(tab)AND (sig_orden_item.sec_ejec = sig_detalle_bserv_cuadro.sec_ejec)#(lf)#(tab)AND (sig_orden_item.tipo_bien = sig_detalle_bserv_cuadro.tipo_bien)#(lf)#(tab)AND (sig_orden_item.grupo_bien = sig_detalle_bserv_cuadro.grupo_bien)#(lf)#(tab)AND (sig_orden_item.clase_bien = sig_detalle_bserv_cuadro.clase_bien)#(lf)#(tab)AND (sig_orden_item.familia_bien = sig_detalle_bserv_cuadro.familia_bien)#(lf)#(tab)AND (sig_orden_item.item_bien = sig_detalle_bserv_cuadro.item_bien)#(lf)#(tab)AND (SIG_ORDEN_ITEM_PPTO.ano_eje = SIG_DETALLE_METAS_CUADRO.ano_eje)#(lf)#(tab)AND (SIG_ORDEN_ITEM_PPTO.SEC_EJEC = SIG_DETALLE_METAS_CUADRO.SEC_EJEC)#(lf)#(tab)AND (SIG_ORDEN_ITEM_PPTO.TIPO_BIEN = SIG_DETALLE_METAS_CUADRO.TIPO_BIEN)#(lf)#(tab)AND (SIG_ORDEN_ITEM_PPTO.SEC_FUNC = SIG_DETALLE_METAS_CUADRO.SEC_FUNC)#(lf)#(tab)AND (SIG_ORDEN_ITEM_PPTO.FUENTE_FINANC = SIG_DETALLE_METAS_CUADRO.FUENTE_FINANC)#(lf)#(tab)AND (SIG_ORDEN_ITEM_PPTO.CLASIFICADOR = SIG_DETALLE_METAS_CUADRO.CLASIFICADOR)#(lf)#(tab)AND (sig_depen_meta_cuadro.ano_eje = sig_centro_costo.ano_eje)#(lf)#(tab)AND (sig_depen_meta_cuadro.sec_ejec = sig_centro_costo.sec_ejec)#(lf)#(tab)AND (sig_depen_meta_cuadro.centro_costo = sig_centro_costo.centro_costo)#(lf)#(tab)AND (sig_orden_item.sec_ejec = catalogo_bien_serv.sec_ejec)#(lf)#(tab)AND (sig_orden_item.tipo_bien = catalogo_bien_serv.tipo_bien)#(lf)#(tab)AND (sig_orden_item.grupo_bien = catalogo_bien_serv.grupo_bien)#(lf)#(tab)AND (sig_orden_item.clase_bien = catalogo_bien_serv.clase_bien)#(lf)#(tab)AND (sig_orden_item.familia_bien = catalogo_bien_serv.familia_bien)#(lf)#(tab)AND (sig_orden_item.item_bien = catalogo_bien_serv.item_bien)#(lf)#(tab)AND (#(lf)#(tab)#(tab)(SIG_ORDEN_ITEM.SEC_EJEC = 196)#(lf)#(tab)#(tab)AND (SIG_ORDEN_ITEM.ANO_EJE >= 2023)#(lf)#(tab)#(tab)AND (#(lf)#(tab)#(tab)#(tab)SIG_ORDEN_ITEM.TIPO_BIEN IN (#(lf)#(tab)#(tab)#(tab)#(tab)'B'#(lf)#(tab)#(tab)#(tab)#(tab),'S'#(lf)#(tab)#(tab)#(tab)#(tab))#(lf)#(tab)#(tab)#(tab)) #(lf)#(tab)#(tab)AND (SIG_ORDEN_ADQUISICION.MES_CALEND >= '01')#(lf)#(tab)#(tab)AND (SIG_ORDEN_ADQUISICION.MES_CALEND <= '12')#(lf)#(tab)#(tab)AND (SIG_ORDEN_ITEM.SEC_ORDEN = '1')#(lf)#(tab)#(tab)AND (SIG_ORDEN_ADQUISICION.TIPO_PPTO = 1)#(lf)#(tab)#(tab)AND (SIG_ORDEN_ADQUISICION.PROVEEDOR >= 1)#(lf)#(tab)#(tab)AND (SIG_DEPEN_META_CUADRO.CENTRO_COSTO LIKE '%')#(lf)#(tab)#(tab)AND (SIG_ORDEN_ITEM.GRUPO_BIEN LIKE '%')#(lf)#(tab)#(tab)AND (SIG_ORDEN_ITEM.CLASE_BIEN LIKE '%')#(lf)#(tab)#(tab)AND (SIG_ORDEN_ITEM.FAMILIA_BIEN LIKE '%')#(lf)#(tab)#(tab)AND (SIG_ORDEN_ITEM.ITEM_BIEN LIKE '%')#(lf)#(tab)#(tab))#(lf)#(tab)AND SIG_ORDEN_ADQUISICION.ANO_CUADRO = sig_cuadro_adquisicion.ANO_EJE #(lf)#(tab)AND SIG_ORDEN_ADQUISICION.SEC_EJEC = sig_cuadro_adquisicion.SEC_EJEC #(lf)#(tab)AND SIG_ORDEN_ADQUISICION.SEC_CUADRO = sig_cuadro_adquisicion.SEC_CUADRO#(lf)#(tab)AND SIG_ORDEN_ADQUISICION.TIPO_BIEN = sig_cuadro_adquisicion.TIPO_BIEN#(lf)#(tab)AND SIG_ORDEN_ITEM.ANO_EJE = SIG_ORDEN_ITEM_PPTO.ANO_EJE#(lf)#(tab)AND SIG_ORDEN_ITEM.SEC_EJEC = SIG_ORDEN_ITEM_PPTO.SEC_EJEC#(lf)#(tab)AND SIG_ORDEN_ITEM.NRO_ORDEN = SIG_ORDEN_ITEM_PPTO.NRO_ORDEN#(lf)#(tab)AND SIG_ORDEN_ITEM.TIPO_BIEN = SIG_ORDEN_ITEM_PPTO.TIPO_BIEN#(lf)#(tab)AND SIG_ORDEN_ITEM.TIPO_PPTO = SIG_ORDEN_ITEM_PPTO.TIPO_PPTO#(lf)#(tab)AND SIG_ORDEN_ITEM.SEC_ORDEN = SIG_ORDEN_ITEM_PPTO.SEC_ORDEN#(lf)#(tab)AND SIG_ORDEN_ITEM.SEC_ITEM = SIG_ORDEN_ITEM_PPTO.SEC_ITEM#(lf)#(tab)AND SIG_ORDEN_ADQUISICION.ANO_EJE = SIG_CERTIFICACION.ANO_EJE#(lf)#(tab)AND SIG_ORDEN_ADQUISICION.SEC_EJEC = SIG_CERTIFICACION.SEC_EJEC#(lf)#(tab)AND SIG_ORDEN_ADQUISICION.NRO_CERTIFICA = SIG_CERTIFICACION.NRO_CERTIFICA#(lf)#(tab)AND SIG_ORDEN_ADQUISICION.CUSER_ID = USERS.CUSER_ID#(lf)GROUP BY sig_orden_adquisicion.ANO_EJE#(lf)#(tab),sig_orden_adquisicion.SEC_EJEC#(lf)#(tab),SIG_ORDEN_ITEM.TIPO_BIEN#(lf)#(tab),sig_orden_adquisicion.MES_CALEND#(lf)#(tab),sig_contratistas.NRO_RUC#(lf)#(tab),sig_contratistas.nombre_prov#(lf)#(tab),sig_orden_adquisicion.nro_orden#(lf)#(tab),sig_orden_adquisicion.EXP_SIAF#(lf)#(tab),sig_orden_adquisicion.fecha_orden#(lf)#(tab),sig_orden_adquisicion.estado#(lf)#(tab),sig_orden_adquisicion.moneda#(lf)#(tab),sig_orden_item.grupo_bien#(lf)#(tab),sig_orden_item.clase_bien#(lf)#(tab),sig_orden_item.familia_bien#(lf)#(tab),sig_orden_item.item_bien#(lf)#(tab),catalogo_bien_serv.nombre_item#(lf)#(tab),sig_catalogo_presentacion.nombre#(lf)#(tab),sig_orden_item.cant_item#(lf)#(tab),sig_orden_item.prec_unit_moneda#(lf)#(tab),sig_orden_item.prec_tot_moneda#(lf)#(tab),sig_orden_item.prec_tot_soles#(lf)#(tab),sig_orden_adquisicion.tipo_cambio#(lf)#(tab),unidad_medida.abreviatura#(lf)#(tab),sig_depen_meta_cuadro.centro_costo#(lf)#(tab),sig_centro_costo.nombre_depend#(lf)#(tab),sig_depen_meta_cuadro.codigo_tarea#(lf)#(tab),unidad_medida.abreviatura#(lf)#(tab),sig_orden_adquisicion.ESTADO_SIAF#(lf)#(tab),sig_orden_adquisicion.TIPO_PROCESO#(lf)#(tab),sig_orden_adquisicion.CONCEPTO#(lf)#(tab),sig_cuadro_adquisicion.NRO_CONS_PAAC#(lf)#(tab),SIG_ORDEN_ITEM_PPTO.FUENTE_FINANC#(lf)#(tab),SIG_ORDEN_ITEM_PPTO.SEC_FUNC#(lf)#(tab),SIG_ORDEN_ITEM_PPTO.ID_CLASIFICADOR#(tab)#(lf)#(tab),SIG_ORDEN_ITEM_PPTO.CLASIFICADOR#(lf)#(tab),SIG_CERTIFICACION.COD_CERTIFICA#(lf)#(tab),SIG_CERTIFICACION.NRO_CERTIFICA_SIAF#(lf)#(tab),SIG_CERTIFICACION.ESTADO_CERTIFICA_SIAF#(lf)#(tab),SIG_ORDEN_ADQUISICION.FLAG_RECEPCION#(lf)#(tab)--,sig_orden_adquisicion.FECHA_RECEPCION#(lf)#(tab)--,SIG_ORDEN_ADQUISICION.FECHA_RECEPCION#(lf)#(tab),SIG_ORDEN_ITEM.PLAZO_ENTREGA#(lf)#(tab),SIG_ORDEN_ADQUISICION.CUSER_ID#(lf)#(tab),USERS.CUSERLNAME", CreateNavigationProperties=false]),
+				    #"Changed Type" = Table.TransformColumnTypes(Source,{{"FECHA_ORDEN", type date}, {"ANO_EJE", type text}, {"SEC_EJEC", type text}, {"NRO_ORDEN", type text}, {"EXP_SIAF", type text}}),
+				    #"Uppercased Text" = Table.TransformColumns(#"Changed Type",{{"ESTADO_ORDEN", Text.Upper, type text}, {"ESTADO_SIAF", Text.Upper, type text}, {"ESTADO_CCP", Text.Upper, type text}}),
+				    #"Added Custom Column" = Table.AddColumn(#"Uppercased Text", "Custom", each Text.PadStart([NRO_ORDEN], 10, "0"), type text),
+				    #"Removed Columns" = Table.RemoveColumns(#"Added Custom Column",{"NRO_ORDEN"}),
+				    #"Renamed Columns" = Table.RenameColumns(#"Removed Columns",{{"Custom", "NRO_ORDEN"}}),
+				    #"Added Custom Column1" = Table.AddColumn(#"Renamed Columns", "Custom", each Text.PadStart([EXP_SIAF], 10, "0"), type text),
+				    #"Uppercased Text1" = Table.TransformColumns(#"Added Custom Column1",{{"MES", Text.Upper, type text}}),
+				    #"Removed Columns1" = Table.RemoveColumns(#"Uppercased Text1",{"EXP_SIAF"}),
+				    #"Renamed Columns1" = Table.RenameColumns(#"Removed Columns1",{{"Custom", "EXPEDIENTE_SIAF"}})
+				in
+				    #"Renamed Columns1"
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navigation
+

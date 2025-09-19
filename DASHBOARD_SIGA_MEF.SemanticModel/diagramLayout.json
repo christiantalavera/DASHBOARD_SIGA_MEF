@@ -1,0 +1,86 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 470,
+            "y": 347
+          },
+          "nodeIndex": "ORDENES_SIGA",
+          "nodeLineageTag": "04f314ed-b62d-4516-8b2a-d6d153d05388",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 0,
+            "y": 123
+          },
+          "nodeIndex": "MEDIDAS",
+          "nodeLineageTag": "7db8b96a-c237-4e2c-a764-c424072feec2",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 284,
+            "y": 123
+          },
+          "nodeIndex": "TITULOS",
+          "nodeLineageTag": "a4b048f1-604a-422b-9c8d-845a9429a0d6",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 852,
+            "y": 75
+          },
+          "nodeIndex": "CALENDARIO",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1136,
+            "y": 235
+          },
+          "nodeIndex": "ParametroMedida",
+          "nodeLineageTag": "fcbc870d-e2f2-4df6-acf6-954842e5849b",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "All tables",
+      "zoomValue": 100,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "All tables",
+  "defaultDiagram": "All tables"
+}
